@@ -6,4 +6,4 @@
 **** LINK[Aircraft]
 **** LINK[Ships]
 **** LINK[Tanks]
-** LINK[Lore Home]
+** https://github.com/LampFucker/LSN-Server/wiki/Lore[Lore Home]
