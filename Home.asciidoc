@@ -18,7 +18,7 @@ Additionally, Event rules will be under here, so make sure to check those.
 
 === Lore ===
 
-LINK to go to our lore section
+https://github.com/LampFucker/LSN-Server/wiki/Lore[Click here] to go to our lore section
 
 In this section we will document the chronicles of our server lore, and the rise
 of the McDonald's Megacorp®, as well as various other "story events" that have
