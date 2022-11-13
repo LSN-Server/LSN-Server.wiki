@@ -1,1 +1,8 @@
 == Welcome to the LSN Server Wiki! ==
+
+: This wiki is a comprehensive page documenting all classes, events, rules, and lore on
+the various LSN servers.
+
+: While this page will have a focus on the hit 2013 game Space Engineers, by Keen 
+Software House, it will also briefly mention Minecraft, Ark: Survival Evolved, and
+other servers.
