@@ -21,4 +21,5 @@ Additionally, Event rules will be under here, so make sure to check those.
 LINK to go to our lore section
 
 In this section we will document the chronicles of our server lore, and the rise
-of the McDonald's Megacorp®
+of the McDonald's Megacorp®, as well as various other "story events" that have
+happened.
