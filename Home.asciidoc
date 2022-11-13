@@ -6,3 +6,7 @@ the various LSN servers.
 While this page will have a focus on the hit 2013 game Space Engineers, by Keen 
 Software House, it will also briefly mention Minecraft, Ark: Survival Evolved, and
 other servers.
+
+=== Events ===
+
+LINK to go 
