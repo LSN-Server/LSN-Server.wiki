@@ -1,5 +1,5 @@
 * https://github.com/LampFucker/LSN-Server/wiki[Home]
-** LINK[Events Home]
+** https://github.com/LampFucker/LSN-Server/wiki/Events[Events Home]
 *** LINK[Event Rules]
 **** LINK[Weapons]
 *** LINK[Event Classes Home]
