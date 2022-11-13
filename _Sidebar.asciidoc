@@ -1,1 +1,1 @@
-* https://github.com/LampFucker/LSN-Server.wiki.git[Home]
+* https://github.com/LampFucker/LSN-Server/wiki[Home]
