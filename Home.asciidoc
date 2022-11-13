@@ -9,7 +9,7 @@ other servers.
 
 === Events ===
 
-https://github.com/LampFucker/LSN-Server/wiki/Events{Click here] to go to our Events Home
+https://github.com/LampFucker/LSN-Server/wiki/Events[Click here] to go to our Events Home
 
 Here are listed all our rules and limitations for events. It is a useful reference
 for helping with your next event-legal build!
