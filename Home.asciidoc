@@ -9,4 +9,16 @@ other servers.
 
 === Events ===
 
-LINK to go 
+LINK to go to our Events Home
+
+Here are listed all our rules and limitations for events. It is a useful reference
+for helping with your next event-legal build!
+
+Additionally, Event rules will be under here, so make sure to check those.
+
+=== Lore ===
+
+LINK to go to our lore section
+
+In this section we will document the chronicles of our server lore, and the rise
+of the McDonald's Megacorp®
