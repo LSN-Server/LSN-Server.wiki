@@ -2,8 +2,8 @@
 ** https://github.com/LampFucker/LSN-Server/wiki/Events[Events Home]
 *** LINK[Event Rules]
 **** LINK[Weapons]
-*** https://github.com/LampFucker/LSN-Server/wiki/Event-Classes[Event Classes Home]
-**** LINK[Aircraft]
-**** LINK[Ships]
-**** LINK[Tanks]
+<!-- *** https://github.com/LampFucker/LSN-Server/wiki/Event-Classes[Event Classes Home]-->
+*** LINK[Aircraft]
+*** LINK[Ships]
+*** LINK[Tanks]
 ** https://github.com/LampFucker/LSN-Server/wiki/Lore[Lore Home]
