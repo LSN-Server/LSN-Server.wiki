@@ -3,6 +3,6 @@
 *** LINK[Event Rules]
 *** LINK[Weapons]
 *** LINK[Aircraft]
-*** LINK[Ships]
+*** https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ships]
 *** LINK[Tanks]
 ** https://github.com/LampFucker/LSN-Server/wiki/Lore[Lore Home]
