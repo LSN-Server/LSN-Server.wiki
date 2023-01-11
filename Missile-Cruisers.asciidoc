@@ -1,0 +1,26 @@
+== Missile Cruiser (CHG) ==
+
+The Missile Cruiser is an alternative form of cruisers. The Missile Cruiser is a cruiser build around missiles rather than guns. To make this sacrifice it looses total caliber in exchange for missiles. 
+
+image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
+Pictured: IMG Desc.
+
+== Stats ==
+
+* Abbreviation: CHG
+* Block Count (Large Grid): 4000-9000
+* Max Speed: 50m/s
+* Max Weapon Caliber: 203mm (8in)
+* Weapon Points: 2800pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: Astraeus, Poseidon, VLS at 150pts, Vanilla Missile Turrets, Vanilla Rocket Launchers, Hyperion(WIP).
+
+== Usage ==
+
+USAGE/DESIGN TIPS
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
