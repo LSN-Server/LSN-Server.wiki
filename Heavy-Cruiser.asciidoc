@@ -1,0 +1,26 @@
+== Class (CH) ==
+
+The Heavy Cruiser is a great balance between speed and firepower. While less speedy than the Light Cruiser they gain armor and firepower at the expense of speed. 
+
+image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
+Pictured: IMG Desc.
+
+== Stats ==
+
+* Abbreviation: CH
+* Block Count (Large Grid): 7000-9000
+* Max Speed: 50m/s
+* Max Weapon Caliber: 300mm (11.81in)
+* Weapon Points: 2800pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: NONE
+
+== Usage ==
+
+USAGE/DESIGN TIPS
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
