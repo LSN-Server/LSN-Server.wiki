@@ -1,0 +1,27 @@
+== Light Cruiser (CL) ==
+
+Light Cruisers are the weakest of the cruiser class having lower firepower relative to other ships in the class. However don't underestimate the Light Cruiser as it sacrifices that firepower for increased speed. 
+
+image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
+Pictured: IMG Desc.
+
+== Stats ==
+
+* Abbreviation: CL
+* Block Count (Large Grid): 4000-7000
+* Max Speed: 55m/s
+* Max Weapon Caliber: 300mm (11.81in)
+* Weapon Points: 2400pts
+* Projector Allowed: true
+* Can Capture Zones: true
+* Can be Unmanned: false
+* Exclusive Weapons: NONE
+
+== Usage ==
+
+USAGE/DESIGN TIPS
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruiser]
+* OTHER LINKS MENTIONED
