@@ -1,6 +1,6 @@
 == Destroyer-Leaders (DL) ==
 
-Destroyers are the most basic class in the Destroyer subtype of ships. As such, they often are the weakest and most numerous of all classes within the subtype. As such, many often are designed for specialist roles or used as testbeds for new ideas (as opposed to a main-line combat unit).
+Destroyer-Leaders are a larger and more expanded type of destroyer. While they lose some speed, they offer far more flexibility due to a 33% increase in weapons. These larger destroyers are better optimized for supporting larger ships, and make excellent https://github.com/LampFucker/LSN-Server/wiki/Destroyer-[Destroyer]-hunters
 
 image::https://user-images.githubusercontent.com/118129493/211923818-c3b4eaa6-df29-4069-8b8b-7d03c09da5c9.jpg[TIN - Vinca in dock at the Naval Nexus]
 Pictured: TIN - Vinca in dock at the Naval Nexus
@@ -19,14 +19,13 @@ Pictured: TIN - Vinca in dock at the Naval Nexus
 
 == Usage ==
 
-Destroyers often have a variety of abilities to provide flexibility to a fleet.
+Destroyer-leaders are one of the most flexible ship classes available in LSN naval events. 
 
-Of these, most make use of their speed to either serve as a harrying force, providing pressure to a fleeing enemy or to quickly navigate the waters to capture points. In such roles, destroyers can be very hard to catch and can provide long-term strategic benefits to a team (as opposed to short-term tactical ones).
+Additionally, due to their small size, Destroyer-leaders can navigate through narrow passages and shallow waters, allowing them to attack from directions that larger, superior vessels cannot.
 
-Additionally, due to their small size, Destroyers can navigate through narrow passages and shallow waters, allowing them to attack from directions that larger, superior vessels cannot.
-
-It is also popular to use destroyers in an Anti-Aircraft role, using a mix of various light AA weapons as well as flak rounds from 203mm Main Guns, an extremely popular choice for its balanced characteristics
+It is also popular to use destroyer-leaders in an Anti-Aircraft role, using a mix of various light AA weapons as well as flak rounds from 203mm Main Guns, an extremely popular choice for its balanced characteristics
 
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers (Subtype)]
+* https://github.com/LampFucker/LSN-Server/wiki/Destroyer-[Destroyer (Class)]
