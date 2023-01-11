@@ -6,3 +6,4 @@ Cruisers are the main form of combat power in LSN naval events. This is due to t
 
 * LINK[Light Cruiser] (CL)
 * LINK[Heavy Cruiser] (CH)
+* LINK[Missile Cruiser] (CHG)
