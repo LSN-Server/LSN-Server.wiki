@@ -19,7 +19,7 @@ Pictured: TIN - Vinca in dock at the Naval Nexus
 
 == Usage ==
 
-Destroyer-leaders are one of the most flexible ship classes available in LSN naval events. 
+Destroyer-leaders are one of the most flexible ship classes available in LSN naval events. due to their slower nature than regular destroyers, these ships often make their mark by supporting larger ships and aggressively hunting down other destroyers.
 
 Additionally, due to their small size, Destroyer-leaders can navigate through narrow passages and shallow waters, allowing them to attack from directions that larger, superior vessels cannot.
 
