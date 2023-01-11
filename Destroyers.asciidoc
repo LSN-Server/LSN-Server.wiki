@@ -2,6 +2,7 @@
 
 Destroyers are the smallest frontline combatants in Naval Events. Their firepower makes them a worthy threat to most vessels, but their small size renders them at a disadvantage to larger vessels (like LINK[cruisers]). Despite this, their expendable and flexible nature makes them a vital component of any team's fleet.
 
+== Classes ==
 Destroyer Classes include:
 * LINK[Destroyer] (DD)
 * LINK[Destroyer-Leader] (DL)
@@ -10,5 +11,6 @@ Destroyer Classes include:
 * LINK[Frigate (Modern)] (FFG)
 * LINK[Schooner] (SH)
 
+== See Also ==
 See Also:
 * LINK[Zeppelin]
