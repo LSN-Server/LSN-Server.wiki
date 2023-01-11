@@ -8,4 +8,4 @@ Check out LINK A for our naval event rules!
 
 To see our Event Classes, check out these links below:
 
-https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes
+For https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes] go here!
