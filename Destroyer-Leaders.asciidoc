@@ -1,17 +1,17 @@
-== Destroyers (DD) ==
+== Destroyer-Leaders (DL) ==
 
 Destroyers are the most basic class in the Destroyer subtype of ships. As such, they often are the weakest and most numerous of all classes within the subtype. As such, many often are designed for specialist roles or used as testbeds for new ideas (as opposed to a main-line combat unit).
 
-image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[ES - Sidonius outside the Naval Nexus]
-Pictured: ES - Sidonius outside the Naval Nexus
+image::https://user-images.githubusercontent.com/118129493/211923818-c3b4eaa6-df29-4069-8b8b-7d03c09da5c9.jpg[TIN - Vinca in dock at the Naval Nexus]
+Pictured: TIN - Vinca in dock at the Naval Nexus
 
 == Stats ==
 
-* Abbreviation: DD
-* Block Count (Large Grid): 2000-3000
-* Max Speed: 65m/s
+* Abbreviation: DL
+* Block Count (Large Grid): 3000-4000
+* Max Speed: 60m/s
 * Max Weapon Caliber: 203mm (8in)
-* Weapon Points: 1200pts
+* Weapon Points: 1600pts
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
