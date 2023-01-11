@@ -7,6 +7,7 @@ Pictured: ES - Sidonius outside the Naval Nexus
 
 == Stats ==
 
+*Abbreviation: DD
 *Block Count (Large Grid): 2000-3000
 *Max Speed: 65m/s
 *Max Weapon Caliber: 203mm (8in)
