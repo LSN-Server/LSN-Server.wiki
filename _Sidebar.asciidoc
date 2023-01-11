@@ -5,7 +5,7 @@
 *** LINK[Aircraft Classes]
 *** https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes]
 **** LINK[Support Ships]
-**** LINK[Destroyers]
+**** https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
 **** LINK[Cruisers]
 **** LINK[Capitals]
 **** LINK[Carriers]
