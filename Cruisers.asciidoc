@@ -1,4 +1,8 @@
 == Cruisers ==
 
-Cruisers are the main form of combat power in LSN naval events. This is due to their Balance between firepower, speed, survivability, and expendability.
+Cruisers are the main form of combat power in LSN naval events. This is due to their Balance between firepower, speed, survivability, and expendability. Additionally, they make excellent Destroyer-hunters and can in some cases help support capitals.
 
+== Classes ==
+
+* LINK[Light Cruiser] (CL)
+* LINK[Heavy Cruiser] (CH)
