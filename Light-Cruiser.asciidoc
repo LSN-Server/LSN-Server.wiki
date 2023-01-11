@@ -24,4 +24,3 @@ USAGE/DESIGN TIPS
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruiser]
-* OTHER LINKS MENTIONED
