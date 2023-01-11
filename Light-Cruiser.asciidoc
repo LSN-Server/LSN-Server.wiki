@@ -12,14 +12,14 @@ Pictured: IMG Desc.
 * Max Speed: 55m/s
 * Max Weapon Caliber: 300mm (11.81in)
 * Weapon Points: 2400pts
-* Projector Allowed: true
-* Can Capture Zones: true
-* Can be Unmanned: false
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
 * Exclusive Weapons: NONE
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+USAGE/DESIGN TIPS HERE
 
 == See Also ==
 
