@@ -6,6 +6,6 @@ rule shit
 
 == Event Classes ==
 
-To see our Event Classes, check out this link below:
+To see our Event Classes, check out these links below:
 
 LINKA
