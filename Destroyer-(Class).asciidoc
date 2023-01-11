@@ -7,15 +7,15 @@ Pictured: ES - Sidonius outside the Naval Nexus
 
 == Stats ==
 
-*Abbreviation: DD
-*Block Count (Large Grid): 2000-3000
-*Max Speed: 65m/s
-*Max Weapon Caliber: 203mm (8in)
-*Weapon Points: 1200pts
-*Projector Allowed: FALSE
-*Can Capture Zones: TRUE
-*Can be Unmanned: FALSE
-*Exclusive Weapons: Custom Torpedoes
+* Abbreviation: DD
+* Block Count (Large Grid): 2000-3000
+* Max Speed: 65m/s
+* Max Weapon Caliber: 203mm (8in)
+* Weapon Points: 1200pts
+* Projector Allowed: FALSE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: Custom Torpedoes
 
 == Usage ==
 
