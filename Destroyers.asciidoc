@@ -10,7 +10,8 @@ Destroyer Classes include:
 * LINK[Missile Destroyer] (DDG)
 * LINK[Submarine] (SS)
 * LINK[Frigate (Modern)] (FFG)
-* LINK[Schooner] (SH)
+
 
 == See Also ==
 * LINK[Zeppelin]
+* LINK[Schooner] (SH)
