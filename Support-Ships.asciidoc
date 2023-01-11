@@ -1,0 +1,16 @@
+== Support Ships ==
+
+Support Ships are a wide category of smaller vessels that provide unique capabilities to a fleet. However, due to their small size, they are only useful in a supporting role.
+
+== Classes ==
+
+* LINK[Frigate (old)] (FR)
+* LINK[Corvette] (CO)
+* LINK[Minelayer] (ML)
+* LINK[Landing Craft] (LC)
+* LINK[Cargo Ship] (CS)
+* LINK[Repair Ship] (RS)
+* LINK[Patrol Boat] (PT)
+* LINK[Scout Vessel] (SV)
+* LINK[Hovercraft] (HC)
+* LINK[Dwarf Submarine] (DS)
