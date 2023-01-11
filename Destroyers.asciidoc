@@ -12,5 +12,4 @@ Destroyer Classes include:
 * LINK[Schooner] (SH)
 
 == See Also ==
-See Also:
 * LINK[Zeppelin]
