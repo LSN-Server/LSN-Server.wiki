@@ -1,4 +1,4 @@
-== Class (CH) ==
+== Heavy Cruiser (CH) ==
 
 The Heavy Cruiser is a great balance between speed and firepower. While less speedy than the Light Cruiser they gain armor and firepower at the expense of speed. 
 
