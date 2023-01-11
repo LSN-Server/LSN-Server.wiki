@@ -26,4 +26,4 @@ Additionally, due to their small size, Destroyers can navigate through narrow pa
 
 == See Also ==
 
-*https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers (Subtype)]
+* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers (Subtype)]
