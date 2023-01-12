@@ -1,6 +1,6 @@
 == Cruisers ==
 
-Cruisers are the main form of combat power in LSN naval events. This is due to their Balance between firepower, speed, survivability, and expendability. Additionally, they make excellent https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyer]-hunters and can in some cases help support capitals.
+Cruisers are the main form of combat power in LSN naval events. This is due to their Balance between firepower, speed, survivability, and expendability. Additionally, they make excellent https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyer]-hunters and can in some cases help support https://github.com/LampFucker/LSN-Server/wiki/Capitals[capitals].
 
 == Classes ==
 
