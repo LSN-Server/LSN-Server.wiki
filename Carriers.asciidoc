@@ -1,6 +1,8 @@
 == Capitals ==
 
-Capitals are the highest concentration of firepower in LSN naval events. Able to engage and win against almost any target of lower size, their presence (and lack of thereof) can significantly alter the course of an engagement. Despite this, they make up very few spawns, making them extremely high-value targets as well.
+Carriers have the unique ability to spawn a wide variety of aircraft.
+
+With such abilities, carriers often become the most potent ship available to a team, able to strike from anywhere at any time with devastating power. However, carriers are often weak and can be sunk by sneak attack, other carriers, or a team breakdown easily.
 
 == Classes ==
 
