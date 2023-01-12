@@ -2,8 +2,8 @@
 
 The Heavy Cruiser is a great balance between speed and firepower. While less speedy than the Light Cruiser they gain armor and firepower at the expense of speed. 
 
-image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
-Pictured: IMG Desc.
+image::https://user-images.githubusercontent.com/118129493/211963025-ca3576ec-f241-4d5b-8bfe-b4f2218fcc50.png[IPR - Romulus in open waters]
+Pictured: IPR - Romulus in open waters
 
 == Stats ==
 
