@@ -11,6 +11,7 @@ Pictured: IPR - Brooklyn 2.0 engaging onshore targets
 * Block Count (Large Grid): 4000-7000
 * Max Speed: 55m/s
 * Max Weapon Caliber: 300mm (11.81in)
+* Max Non-Forward Engines (Per Side): 12
 * Weapon Points: 2400pts
 * Projector Allowed: TRUE
 * Can Capture Zones: TRUE
