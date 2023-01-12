@@ -9,9 +9,13 @@ Battlecarriers allow a player to combine the advantages of a traditional surface
 image::https://user-images.githubusercontent.com/118129493/212167609-b8635904-229b-41a9-a207-e21bd305d5eb.png[TIN - Raxa outside the McNavalAcademy™. Note the large caliber guns and the flight deck.]
 Pictured: TIN - Raxa outside the McNavalAcademy™. Note the large caliber guns and the flight deck.
 
-== Stats ==
+== How Battlecarriers Work ==
 
+While the term "Battlecarrier" implies a mix between LINK[Battleship] and https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carrier], the term also refers to any hybridization between a surface warship and a carrier.
 
+To balance battlecarriers, it is decided that any non-dedicated carrier vessel with a flight deck, gets a 67% Weapon point deduction, in exchange for the ability to field 10 aircraft of the VTOL or Spotter type.
+
+What makes this stand out is that the weapon point deduction does not affect max weapon caliber, allowing a battlecarrier to retain the same main guns (albeit in fewer quantity) as its non-battlecarrier counterpart, often times far larger than the largest guns on dedicated carriers.
 
 == Usage ==
 
