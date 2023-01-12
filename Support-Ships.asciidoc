@@ -14,3 +14,8 @@ Support Ships are a wide category of smaller vessels that provide unique capabil
 * LINK[Scout Vessel] (SV)
 * LINK[Hovercraft] (HC)
 * LINK[Dwarf Submarine] (DS)
+
+== See Also ==
+
+* LINK[Rowboat] (RB)
+* LINK[Freedom] (FRE)
