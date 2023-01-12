@@ -1,6 +1,6 @@
 == Heavy Cruiser (CH) ==
 
-The Heavy Cruiser is a great balance between speed and firepower. While less speedy than the Light Cruiser they gain armor and firepower at the expense of speed. 
+The Heavy Cruiser is a great balance between speed and firepower. While less speedy than the Light Cruiser they gain armor and firepower at the expense of speed. Additionally, they are capable of providing support against smaller capitals due to their large size (compared to other cruisers)
 
 image::https://user-images.githubusercontent.com/118129493/211963025-ca3576ec-f241-4d5b-8bfe-b4f2218fcc50.png[IPR - Romulus in open waters]
 Pictured: IPR - Romulus in open waters
@@ -19,7 +19,9 @@ Pictured: IPR - Romulus in open waters
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+Like Capitals, it is recommended to make it possible for all your guns to fire a full broadside. Due to your small size and elevated stature (as compared to LINK[light cruisers]), being able to maximize firepower effectiveness is crucial.
+
+Heavy Cruisers, like other cruisers, should be used as support ships, assisting larger vessels and chasing down smaller ships. one on one engagements with capitals should be avoided, as heavy cruisers lack the speed, armor, or firepower to compete.
 
 == See Also ==
 
