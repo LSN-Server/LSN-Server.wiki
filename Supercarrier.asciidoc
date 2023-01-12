@@ -17,6 +17,7 @@ Pictured: IMG Desc.
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
+* Aircraft Types: Fighters/Scouts (x24), Bombers/Attack Aircraft (x6)
 
 == Usage ==
 
