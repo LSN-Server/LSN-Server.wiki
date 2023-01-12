@@ -27,7 +27,7 @@ However, in terms of strategic role, there are two schools of thought on how a b
 
 Second Rate Carrier-type designs are battlecarriers that emphasize aerial warfare over surface warfare. These vessels often have substantial anti-aircraft armaments (similar to dedicated carriers), but lack any way to ward off a surface threat. 
 
-Often times, these vessels are used when carriers are not available and fill the gap left behind.
+Often times, these vessels are used when carriers are not available and fill the gap left behind. These ships also tend to be smaller, pushing the lower limit of battlecarriers in order to not waste spawns for larger ships
 
 image::https://user-images.githubusercontent.com/118129493/212171936-634784ed-c33a-40cf-9854-2def02427704.png[Chieftain Battlecarrier, note the lack of large caliber guns]
 Pictured: Chieftain Battlecarrier, note the lack of large caliber guns
