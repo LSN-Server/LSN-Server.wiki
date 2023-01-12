@@ -2,8 +2,8 @@
 
 Class Description
 
-image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
-Pictured: TIN - Zweihänder.
+image::https://user-images.githubusercontent.com/118129493/212196205-529989d0-0204-4aa8-a19a-da27d19b94c1.png[TIN - Zewihänder in open waters]
+Pictured: TIN - Zweihänder in open waters.
 
 == Stats ==
 
