@@ -19,7 +19,13 @@ What makes this stand out is that the weapon point deduction does not affect max
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+Overall, Battlecarriers excel at providing fighter cover for allied ships and destroying smaller surface targets like tanks and LINK[patrol boats]. If left unchecked, a battlecarrier is enough to nullify the bomber forces of any dedicated carrier.
+
+However, in terms of strategic role, there are two schools of thought on how a battlecarrier should be built.
+
+=== Second Rate Carrier ===
+
+=== All Offense ===
 
 == See Also ==
 
