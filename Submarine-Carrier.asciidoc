@@ -1,6 +1,6 @@
 == Submarine Carrier (SCV) ==
 
-ATTENTION: This Class is a optional substitute for a LINK[Light Cruiser] Spawn
+ATTENTION: This Class is an optional substitute for a https://github.com/LampFucker/LSN-Server/wiki/Light-Cruiser[Light Cruiser] Spawn
 
 Submarine Carriers are a type of carrier that offer the unique ability to submerge themselves. 
 
