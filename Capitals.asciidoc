@@ -14,5 +14,5 @@ Capitals are the highest concentration of firepower in LSN naval events. Able to
 * LINK[Pocket Battleship] (BBP)
 * LINK[Frigate (Sail)] (FSA)
 * LINK[Galleon] (GA)
-* LINK[Battlecarrier]
 * LINK[Ironclad] (IC)
+* LINK[Battlecarrier]
