@@ -34,6 +34,11 @@ Pictured: Chieftain Battlecarrier, note the lack of large caliber guns
 
 === All Offense ===
 
+All-Offense-type Battlecarriers emphasize the role of surface combat over aerial combat. Instead of using their aircraft for striking power, All-Offense-type Battlecarriers use their aircraft for defense only, and instead attack with large caliber guns. The downside of this style of battlecarrier is that it is extremely vulnerable to air attack, as it usually has very little AA.
+
+image::https://user-images.githubusercontent.com/118129493/212178640-9e2dce6d-0bda-4f0a-8e14-cba126770ab4.jpg[TIN - Sahelanthropus at sea. Note the armament focus]
+Pictured: TIN - Sahelanthropus at sea. Note the armament focus
+
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers]
