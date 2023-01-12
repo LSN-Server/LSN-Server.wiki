@@ -31,5 +31,5 @@ While not effective at sinking ships, it is great for defending allied ships and
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers (Subtype)]
-* BCV
+* https://github.com/LampFucker/LSN-Server/wiki/Battlecarriers[Battlecarrier]
 * SUB
