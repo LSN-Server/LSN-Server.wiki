@@ -2,8 +2,8 @@
 
 Light Cruisers are the weakest of the cruiser class having lower firepower relative to other ships in the class. However don't underestimate the Light Cruiser as it sacrifices that firepower for increased speed. 
 
-image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
-Pictured: IMG Desc.
+image::https://user-images.githubusercontent.com/118129493/211966728-322a6294-9dfb-4046-980d-75a4b017cff9.jpg[IPR - Brooklyn 2.0 engaging onshore targets]
+Pictured: IPR - Brooklyn 2.0 engaging onshore targets
 
 == Stats ==
 
@@ -19,7 +19,9 @@ Pictured: IMG Desc.
 
 == Usage ==
 
-USAGE/DESIGN TIPS HERE
+Light Cruisers are typically best used for fighting destroyers and other cruisers. They are far more powerful in most respects compared to destroyers, but lack any armor to stand up to capitals, and often may have difficulty against LINK[heavy cruisers]
+
+Despite this, Light Cruisers make excellent escorts and destroyer-hunters.
 
 == See Also ==
 
