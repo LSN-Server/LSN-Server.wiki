@@ -6,5 +6,5 @@ For simplicity, we have divided all classes into 5 categories: Support Ships, De
 * https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ships]
 * https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
-* Capitals
+* https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
 * Carriers
