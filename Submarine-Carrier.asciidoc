@@ -1,6 +1,8 @@
 == Submarine Carrier (SCV) ==
 
-Submarine Carriers are a type of carrier that offer the unique ability to submerge themselves.
+ATTENTION: This Class is a optional substitute for a LINK[Light Cruiser] Spawn
+
+Submarine Carriers are a type of carrier that offer the unique ability to submerge themselves. 
 
 image::https://user-images.githubusercontent.com/118129493/212161036-f7c1d798-f201-4af6-8178-fb6d935f5cf0.jpg[_Submissive and Submersive_ in the English Channel]
 Pictured: _Submissive and Submersive_ in the English Channel
@@ -17,6 +19,7 @@ Pictured: _Submissive and Submersive_ in the English Channel
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
+* Exclusive Blocks: Stealth Drive (and 8x heat sinks included)
 * Aircraft Types: Fighter/Scout (x10)
 
 == Usage ==
@@ -28,3 +31,4 @@ Also, consider the width of your flight deck(s). This is far more of a limiting 
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers (Subtype)]
+* BCV
