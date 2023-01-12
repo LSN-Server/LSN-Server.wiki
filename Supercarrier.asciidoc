@@ -23,7 +23,7 @@ Pictured: TIN - Zweihänder in open waters.
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+Supercarriers are best used as the center of an attack, able to inflict severe damage on all surface targets. It is also a good idea to give them wide flight decks and large hangars, so they can properly land and launch extremely large aircraft.
 
 == See Also ==
 
