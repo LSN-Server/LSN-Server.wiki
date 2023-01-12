@@ -2,7 +2,9 @@
 
 The Missile Cruiser is an alternative form of cruisers. The Missile Cruiser is a cruiser build around missiles rather than guns. To make this sacrifice it looses total caliber in exchange for missiles. 
 
-image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
+Their main
+
+image::https://user-images.githubusercontent.com/118129493/211970725-3da652b5-d4b1-4461-a783-15e3e7658a57.jpg[IMG Desc.]
 Pictured: IMG Desc.
 
 == Stats ==
