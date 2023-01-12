@@ -13,7 +13,7 @@ Pictured: _Submissive and Submersive_ in the English Channel
 * Block Count (Large Grid): 3000-8000
 * Max Speed: 30m/s Submerged / 45m/s Surface
 * Max Weapon Caliber: 100mm (4in)
-//* Max Non-Forward Engines (Per Side): 6
+* Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 400pts
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
