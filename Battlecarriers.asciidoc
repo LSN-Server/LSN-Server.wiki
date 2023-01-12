@@ -2,21 +2,16 @@
 
 **ATTENTION: This is a type of ship for experienced builders. It is not a ship of its own but instead replaces the ship it is based on.**
 
+Battlecarriers are a phenomenon that arose in respect to rules regarding VTOL aircraft. While most aircraft have to be launched from a dedicated carrier class, VTOL aircraft, scout aircraft, and helicopters are not limited to exclusively dedicated carriers, and have been expanded to other types of ships.
+
+Battlecarriers allow a player to combine the advantages of a traditional surface warship (such as a https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruiser]), with the ability of carriers to provide fighter cover.
+
 image::https://user-images.githubusercontent.com/118129493/212167609-b8635904-229b-41a9-a207-e21bd305d5eb.png[TIN - Raxa outside the McNavalAcademy™. Note the large caliber guns and the flight deck.]
 Pictured: TIN - Raxa outside the McNavalAcademy™. Note the large caliber guns and the flight deck.
 
 == Stats ==
 
-* Abbreviation: XX
-* Block Count (Large Grid): XXXXX-XXXXX
-* Max Speed: XXm/s
-* Max Weapon Caliber: XXXmm (XXin)
-* Max Non-Forward Engines (Per Side): XX
-* Weapon Points: XXXXpts
-* Projector Allowed: BOOL
-* Can Capture Zones: BOOL
-* Can be Unmanned: BOOL
-* Exclusive Weapons: NONE
+
 
 == Usage ==
 
