@@ -1,11 +1,11 @@
 == Missile Cruiser (CHG) ==
 
-The Missile Cruiser is an alternative form of cruisers. The Missile Cruiser is a cruiser build around missiles rather than guns. To make this sacrifice it looses total caliber in exchange for missiles. 
+The Missile Cruiser is an alternative form of cruisers. The Missile Cruiser is a cruiser build around missiles rather than guns. To make this sacrifice it looses total caliber in exchange for missiles. These cruisers are excellent at speeding the onset of attrition on enemy vessels.
 
 Their main
 
-image::https://user-images.githubusercontent.com/118129493/211970725-3da652b5-d4b1-4461-a783-15e3e7658a57.jpg[IMG Desc.]
-Pictured: IMG Desc.
+image::https://user-images.githubusercontent.com/118129493/211970725-3da652b5-d4b1-4461-a783-15e3e7658a57.jpg[TIN - Hephaestus with a XV-708 fly-by]
+Pictured: TIN - Hephaestus with a XV-708 fly-by
 
 == Stats ==
 
