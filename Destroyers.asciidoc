@@ -1,6 +1,6 @@
 == Destroyers ==
 
-Destroyers are the smallest frontline combatants in Naval Events. Their firepower makes them a worthy threat to most vessels, but their small size renders them at a disadvantage to larger vessels (like LINK[cruisers]). Despite this, their expendable and flexible nature makes them a vital component of any team's fleet.
+Destroyers are the smallest frontline combatants in Naval Events. Their firepower makes them a worthy threat to most vessels, but their small size renders them at a disadvantage to larger vessels (like https://github.com/LampFucker/LSN-Server/wiki/Cruisers[cruisers]). Despite this, their expendable and flexible nature makes them a vital component of any team's fleet.
 
 == Classes ==
 Destroyer Classes include:
