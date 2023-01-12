@@ -19,7 +19,7 @@ Pictured: IPR - Romulus in open waters
 
 == Usage ==
 
-Like Capitals, it is recommended to make it possible for all your guns to fire a full broadside. Due to your small size and elevated stature (as compared to LINK[light cruisers]), being able to maximize firepower effectiveness is crucial.
+Like Capitals, it is recommended to make it possible for all your guns to fire a full broadside. Due to your small size and elevated stature (as compared to https://github.com/LampFucker/LSN-Server/wiki/Light-Cruiser[light cruisers]), being able to maximize firepower effectiveness is crucial.
 
 Heavy Cruisers, like other cruisers, should be used as support ships, assisting larger vessels and chasing down smaller ships. one on one engagements with capitals should be avoided, as heavy cruisers lack the speed, armor, or firepower to compete.
 
