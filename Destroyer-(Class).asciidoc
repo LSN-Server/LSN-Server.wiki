@@ -11,6 +11,7 @@ Pictured: ES - Sidonius outside the Naval Nexus
 * Block Count (Large Grid): 2000-3000
 * Max Speed: 65m/s
 * Max Weapon Caliber: 203mm (8in)
+* Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1200pts
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
