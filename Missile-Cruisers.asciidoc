@@ -21,7 +21,9 @@ Pictured: TIN - Hephaestus with a XV-708 fly-by
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+Missile Cruisers excel at engaging damaged vessels or ships that lack proper Anti-Air defenses. Additionally, they are great at applying pressure to larger vessels. Ideally, Missile Cruisers can slowly help bog down and eventually sink far larger ships.
+
+CHGs also feature the semi-unique ability to fire over terrain and other ships, allowing them to strike from complete safety.
 
 == See Also ==
 
