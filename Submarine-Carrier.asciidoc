@@ -2,7 +2,7 @@
 
 ATTENTION: This Class is an optional substitute for a https://github.com/LampFucker/LSN-Server/wiki/Light-Cruiser[Light Cruiser] Spawn
 
-Submarine Carriers are a type of carrier that offer the unique ability to submerge themselves. 
+Submarine Carriers are a type of carrier that offer the unique ability to submerge themselves. However, it has limited striking potential putting it at a disadvantage to other vessels.
 
 image::https://user-images.githubusercontent.com/118129493/212161036-f7c1d798-f201-4af6-8178-fb6d935f5cf0.jpg[_Submissive and Submersive_ in the English Channel]
 Pictured: _Submissive and Submersive_ in the English Channel
@@ -24,9 +24,9 @@ Pictured: _Submissive and Submersive_ in the English Channel
 
 == Usage ==
 
-Generally, it is recommended to build carriers with a specialization in anti-aircraft operations. This is because carriers usually are the highest priority target of enemy aircraft.
+Submarine Carriers are useful for providing temporary fighter cover to areas and moving through hostile areas.
 
-Also, consider the width of your flight deck(s). This is far more of a limiting factor now with the ability to use Strategic Bombers and Gunships.
+While not effective at sinking ships, it is great for defending allied ships and shooting down enemy aircraft.
 
 == See Also ==
 
