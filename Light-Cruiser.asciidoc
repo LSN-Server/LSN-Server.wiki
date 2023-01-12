@@ -19,7 +19,7 @@ Pictured: IPR - Brooklyn 2.0 engaging onshore targets
 
 == Usage ==
 
-Light Cruisers are typically best used for fighting destroyers and other cruisers. They are far more powerful in most respects compared to destroyers, but lack any armor to stand up to capitals, and often may have difficulty against LINK[heavy cruisers]
+Light Cruisers are typically best used for fighting destroyers and other cruisers. They are far more powerful in most respects compared to destroyers, but lack any armor to stand up to capitals, and often may have difficulty against https://github.com/LampFucker/LSN-Server/wiki/Heavy-Cruiser[heavy cruisers]
 
 Despite this, Light Cruisers make excellent escorts and destroyer-hunters.
 
