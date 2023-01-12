@@ -1,0 +1,18 @@
+== Capitals ==
+
+Capitals are the highest concentration of firepower in LSN naval events. Able to engage and win against almost any target of lower size, their presence (and lack of thereof) can significantly alter the course of an engagement. Despite this, they make up very few spawns, making them extremely high-value targets as well.
+
+== Classes ==
+
+* LINK[Battlecruiser] (BC)
+* LINK[Battleship] (BB)
+* LINK[Flagship] (FS)
+
+== See Also ==
+
+* LINK[Titan] (TC)
+* LINK[Pocket Battleship] (BBP)
+* LINK[Frigate (Sail)] (FSA)
+* LINK[Galleon] (GA)
+* LINK[Battlecarrier]
+* LINK[Ironclad] (IC)
