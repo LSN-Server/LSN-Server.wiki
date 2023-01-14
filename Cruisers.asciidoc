@@ -14,5 +14,5 @@ Cruisers are the main form of combat power in LSN naval events. This is due to t
 * LINK[Ground Effect Vehicle] (GEV)
 //* LINK[Brig] (BR)
 //* LINK[Bargue] (BG)
-* LINK[Frigate (Modern)] (FFG)
+* https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Modern)[Frigate (Modern)] (FFG)
 * LINK[Battlecruiser] (BC)
