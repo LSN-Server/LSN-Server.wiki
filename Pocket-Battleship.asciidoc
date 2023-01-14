@@ -26,6 +26,6 @@ USAGE/DESIGN TIPS
 
 == See Also ==
 
-* https://github.com/LampFucker/LSN-Server/wiki/Cruisers
+* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Battlecruiser]
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Battleship]
