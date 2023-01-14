@@ -24,7 +24,9 @@ Pictured: TIN - Athens off the coast of Florida.
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+It is heavily recommended for one of these ships to use the largest guns available (often a 300mm gun). This allows it to inflict far more significant damage upon enemy cruisers.
+
+Additionally, Modern Frigates make excellent Destroyer-hunters, capable of outrunning, outgunning, and being too heavily armored for most Destroyers to be able to reasonably fight against.
 
 == See Also ==
 
