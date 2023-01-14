@@ -4,6 +4,8 @@ Support Ships are a wide category of smaller vessels that provide unique capabil
 
 == Classes ==
 
+Support classes include:
+
 * LINK[Frigate (Missile)] (FR)
 * LINK[Corvette] (CO)
 * LINK[Minelayer] (ML)
