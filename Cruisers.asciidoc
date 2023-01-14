@@ -4,6 +4,8 @@ Cruisers are the main form of combat power in LSN naval events. This is due to t
 
 == Classes ==
 
+Cruiser classes include:
+
 * https://github.com/LampFucker/LSN-Server/wiki/Light-Cruiser[Light Cruiser] (CL)
 * https://github.com/LampFucker/LSN-Server/wiki/Heavy-Cruiser[Heavy Cruiser] (CH)
 * https://github.com/LampFucker/LSN-Server/wiki/Missile-Cruisers[Missile Cruiser] (CHG)
