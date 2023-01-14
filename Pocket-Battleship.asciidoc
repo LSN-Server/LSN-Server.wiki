@@ -2,7 +2,7 @@
 
 **ATTENTION: This Class is an optional substitute for a https://github.com/LampFucker/LSN-Server/wiki/Heavy-Cruiser[Heavy Cruiser] Spawn**
 
-Pocket Battleships are a variant of Heavy Cruisers that focus on serving alongside or standing in for capitals. As such, they trade total firepower to field similar weapon characteristics to LINK[Battlecruisers].
+Pocket Battleships are a variant of Heavy Cruisers that focus on serving alongside or standing in for capitals. As such, they trade total firepower to field similar weapon characteristics to https://github.com/LampFucker/LSN-Server/wiki/Battlecruiser[Battlecruisers].
 
 image::https://user-images.githubusercontent.com/118129493/212497291-9ecfe2d6-94c5-4c87-a6e7-9f4613adbdeb.jpg[Crimson Maiden outside the Naval Nexus]
 Pictured: _Crimson Maiden_ outside the Naval Nexus. Note the 400mm(16in) Main Armament
