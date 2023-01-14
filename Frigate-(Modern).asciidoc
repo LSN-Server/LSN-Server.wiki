@@ -4,7 +4,7 @@ _"Frigate" refers to multiple articles. For other uses, see https://github.com/L
 
 **ATTENTION: This Class is an optional substitute for two https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer] Spawns**
 
-Modern Frigates (Sometimes refered to as a "Scout https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruiser]") are an alternative to Destroyers that presents a similarly sized vessel with a 300mm (12in) Cruiser-like Armament. These ships make useful fleet-support alternatives to a traditional Destroyer
+Modern Frigates (Sometimes refered to as a "Scout https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruiser]" due to its characteristics) are an alternative to Destroyers that presents a similarly sized vessel with a 300mm (12in) Cruiser-like Armament. These ships make useful fleet-support alternatives to a traditional Destroyer
 
 image::https://user-images.githubusercontent.com/118129493/212497915-414fb0e5-99d3-4902-9a49-dcd081f7ad38.jpg[TIN - Athens off the coast of Florida]
 Pictured: TIN - Athens off the coast of Florida.
