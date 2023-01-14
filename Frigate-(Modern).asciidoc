@@ -1,6 +1,6 @@
 == Frigate (Modern) (FFG) ==
 
-**ATTENTION: This Class is an optional substitute for two https://github.com/LampFucker/LSN-Server/wiki/Destroyer[Destroyer] Spawns**
+**ATTENTION: This Class is an optional substitute for two https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer] Spawns**
 
 Class Description
 
