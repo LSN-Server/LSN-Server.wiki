@@ -1,6 +1,6 @@
 == Frigate (Modern) (FFG) ==
 
-_"Frigate" refers to multiple articles. For other uses, see https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Disambiguation)[Frigate-(Disambiguation)]_
+_"Frigate" refers to multiple articles. For other uses, see https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Disambiguation)[Frigate (Disambiguation)]_
 
 **ATTENTION: This Class is an optional substitute for two https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer] Spawns**
 
