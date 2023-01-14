@@ -1,0 +1,34 @@
+== Battlecruiser (BC) ==
+
+Battlecruisers are lighter, faster capitals (as opposed to LINK[Battleships]). They emphasize speed and cruiser-hunting abilities over firepower. As such, they tend to be seen as "Light Battleships".
+
+image::https://user-images.githubusercontent.com/118129493/212500946-6c08ddec-acde-44cc-8786-eaeeabd05903.jpg[Arcum II in open waters]
+Pictured: _Arcum II_ in open waters.
+
+== Stats ==
+
+* Abbreviation: BC
+* Block Count (Large Grid): 9000-13000
+* Max Speed: 50m/s
+* Max Weapon Caliber: 400mm (16in)
+* Max Non-Forward Engines (Per Side): 20
+* Weapon Points: 3400pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: NONE
+
+== Usage ==
+
+Battlecruisers often are used as "Diet Battleships" (not to be confused with https://github.com/LampFucker/LSN-Server/wiki/Pocket-Battleship[Pocket Battleships]), trading firepower for superior speed. Despite this, Battlecruisers can still trade blows with ease with a Battleship.
+
+A Pillar of Battlecruiser design is "centerline turrets", or the decision to allow all of your turrets to fire off either broadside. this allows efficient use of your firepower, especially given your disadvantages against other capitals.
+
+Most Battlecruisers use either 5 or 6 400mm (16in) turrets. However, armaments can vary. A Battlecruiser can use upwards of 8 turrets, but this is not recommended as it makes the ship vulnerable to aircraft.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
+* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
+* https://github.com/LampFucker/LSN-Server/wiki/Pocket-Battleship[Pocket Battleship]
+* LINK[Battleships]
