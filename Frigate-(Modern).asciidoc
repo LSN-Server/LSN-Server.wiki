@@ -4,8 +4,8 @@
 
 Class Description
 
-image::https://user-images.githubusercontent.com/118129493/212497915-414fb0e5-99d3-4902-9a49-dcd081f7ad38.jpg[IMG Desc.]
-Pictured: IMG Desc.
+image::https://user-images.githubusercontent.com/118129493/212497915-414fb0e5-99d3-4902-9a49-dcd081f7ad38.jpg[TIN - Athens off the coast of Florida]
+Pictured: TIN - Athens off the coast of Florida.
 
 == Stats ==
 
@@ -26,5 +26,5 @@ USAGE/DESIGN TIPS
 
 == See Also ==
 
-* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[SHIP SUBTYPE]
-* OTHER LINKS MENTIONED
+* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
+//* OTHER LINKS MENTIONED
