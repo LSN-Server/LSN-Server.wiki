@@ -4,7 +4,7 @@ Capitals are the highest concentration of firepower in LSN naval events. Able to
 
 == Classes ==
 
-* LINK[Battlecruiser] (BC)
+* https://github.com/LampFucker/LSN-Server/wiki/Battlecruiser[Battlecruiser] (BC)
 * LINK[Battleship] (BB)
 * LINK[Flagship] (FS)
 
