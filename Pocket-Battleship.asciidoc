@@ -22,10 +22,12 @@ Pictured: _Crimson Maiden_ outside the Naval Nexus. Note the 400mm(16in) Main Ar
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+Pocket Battleships are best used as a "Light LINK[Battlecruiser]", destroying enemy cruisers and supporting larger capitals in combat. However, one should be careful to not be overwhelmed, as Pocket Battleships lack the close-range firepower to fight off multiple attackers.
+
+Instead, use the cover of allies to maximize your effectiveness.
 
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
-* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Battlecruiser]
-* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Battleship]
+* LINK[Battlecruiser]
+* LINK[Battleship]
