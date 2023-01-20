@@ -20,7 +20,7 @@ Pictured: TIN - Athens off the coast of Florida.
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
-* Exclusive Weapons: NONE
+* Exclusive Weapons: Custom Torpedoes
 
 == Usage ==
 
