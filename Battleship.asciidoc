@@ -20,7 +20,7 @@ Pictured: Fleet of SSS Arbalest Dreadnoughts
 
 == Usage ==
 
-Battleships tend to be one of the simplest classes to build. Simply just build a large vessel that can fire to either broadside. However, with the primary threat of aircraft, there are several schools of thought on how much weaponry to allocate for offense (against ships) and defense (against aircraft)
+Battleships tend to be one of the simplest classes to build. Simply just build a large vessel that can fire to either broadside. However, with the primary threat of aircraft, there are several schools of thought on how much weaponry to allocate for offense (against ships) and defense (against aircraft). 
 
 === 5-Turret ===
 
@@ -33,6 +33,10 @@ This layout allows an even balance between offensive and defensive armaments.
 Also high in popularity are 4-Turret arrangements, based on the Real-world Standard Battleships, which lie in an AB-XY fashion. These ships tend to sacrifice anti-ship firepower for more defensive weapons. These ships see the most success in events where aircraft are a major threat, allowing them to better cover allies (and themselves) with AA fire.
 
 Often times, these ships use 100mm or 200mm Dual-Purpose Secondary Armaments to help close the anti-ship firepower gap with other types of arrangements without sacrificing AA effectiveness. 
+
+=== 6-Turret ===
+
+On the opposite end of the spectrum, some opt for 6-Turret Arrangements (either in ABC-XYZ or AB-PQ-XY arrangements) to maximize offensive firepower. Despite this, these ships start to struggle against aircraft, and aren't very useful when aircraft are available.
 
 == See Also ==
 
