@@ -2,10 +2,11 @@
 
 **ATTENTION: This Class is an optional substitute a https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer] Spawn**
 
-Based on the various riverine warships of the 1860-1960 period. These ships are characterized by carrying disproportionately-sized weapons
+Based on the various riverine warships of the 1860-1960 period. These ships are characterized by carrying disproportionately-sized weapons. These ships however, are limited to only a 7km radius around a team spawn, or any otherwise designated area.
 
-image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
-Pictured: IMG Desc.
+image::https://user-images.githubusercontent.com/118129493/214996803-df9a1dfd-2f01-4986-9eac-1568e7496674.jpg[IPR-operated River Monitor in the Mississippi River]
+Pictured: IPR-operated River Monitor in the Mississippi River.
+
 
 == Stats ==
 
@@ -15,9 +16,9 @@ Pictured: IMG Desc.
 * Max Weapon Caliber: NONE
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1000pts
-* Projector Allowed: BOOL
-* Can Capture Zones: BOOL
-* Can be Unmanned: BOOL
+* Projector Allowed: FALSE
+* Can Capture Zones: FALSE
+* Can be Unmanned: FALSE
 * Exclusive Weapons: NONE
 
 == Usage ==
