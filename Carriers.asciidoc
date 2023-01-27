@@ -15,5 +15,5 @@ Carrier classes include:
 
 == See Also ==
 
-* LINK[Hypercarrier] (HCVN)
+* https://github.com/LampFucker/LSN-Server/wiki/Hypercarrier[Hypercarrier] (HCVN)
 * https://github.com/LampFucker/LSN-Server/wiki/Battlecarriers[Battlecarrier]
