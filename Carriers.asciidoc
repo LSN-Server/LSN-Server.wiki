@@ -8,7 +8,7 @@ With such abilities, carriers often become the most potent ship available to a t
 
 Carrier classes include:
 
-* LINK[Escort Carrier] (CVE)
+* https://github.com/LampFucker/LSN-Server/wiki/Escort-Carrier[Escort Carrier] (CVE)
 * https://github.com/LampFucker/LSN-Server/wiki/Carrier-(Class)[Carrier (Class)] (CV)
 * https://github.com/LampFucker/LSN-Server/wiki/Supercarrier[Supercarrier] (CVN)
 * https://github.com/LampFucker/LSN-Server/wiki/Submarine-Carrier[Submarine Carrier] (CVS)
