@@ -1,6 +1,6 @@
 == Ground-Effect Vehicle (GEV) ==
 
-**ATTENTION: This Class is an optional substitute for a https://github.com/LampFucker/LSN-Server/wiki/Missile-Cruiser[Missile Cruiser] Spawn**
+**ATTENTION: This Class is an optional substitute for a https://github.com/LampFucker/LSN-Server/wiki/Missile-Cruisers[Missile Cruiser] Spawn**
 
 GEVs are larger variants of hovercraft that are capable of carrying large weapon payloads similar to that of aircraft.
 
