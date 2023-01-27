@@ -1,0 +1,30 @@
+== Flagship (FS) ==
+
+Flagships are the largest available capital available to a team in an event. These ships have slightly improved armament and far greater size at the cost of some speed.
+
+image::https://user-images.githubusercontent.com/118129493/215000678-20390d1d-1a45-47c0-8d43-1dbc770a5454.jpg[IPR - Conqueror outside the Naval Nexus]
+Pictured: IPR - Conqueror outside the Naval Nexus
+
+== Stats ==
+
+* Abbreviation: FS
+* Block Count (Large Grid): 13000-15000
+* Max Speed: 40m/s
+* Max Weapon Caliber: 500mm (20in)
+* Max Non-Forward Engines (Per Side): 20
+* Weapon Points: 4000pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: NONE
+
+== Usage ==
+
+Flagships tend to be the larger cousins to https://github.com/LampFucker/LSN-Server/wiki/Battleship[Battleships]. This means that in most cases, a Flagship would win one on one with a Battleship. Despite this, Flagships are slow, and easily can be left behind by allies, meaning Flagship users have to be very methodical and strategic with their decisions.
+
+Additionally, Flagships shine in Capital-centric events, where they can lead a formation of other capitals, absorbing any oncoming damage.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
+* https://github.com/LampFucker/LSN-Server/wiki/Battleship[Battleship]
