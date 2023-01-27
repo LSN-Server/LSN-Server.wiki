@@ -1,0 +1,31 @@
+== Escort Carrier (CVE) ==
+
+Escort Carriers (Sometimes referred to as Light Carriers) are smaller carriers characterized by their higher speed and smaller aircraft compliment.
+
+image::https://user-images.githubusercontent.com/118129493/214998041-c63e53c7-dcdc-435c-a3d7-a82f0d1e5317.jpg[Taxon in open waters]
+Pictured: _Taxon_ in open waters
+
+
+== Stats ==
+
+* Abbreviation: CVE
+* Block Count (Large Grid): 0-9000
+* Max Speed: 65m/s
+* Max Weapon Caliber: 152mm (6in)
+//* Max Non-Forward Engines (Per Side): XX
+* Weapon Points: 900pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: TRUE
+* Exclusive Weapons: NONE
+* Aircraft Types: Fighters/Scouts (x13), Bombers (x2)
+
+== Usage ==
+
+due to their smaller airgroup, Escort Carriers are forced to be more strategic with how they use their aircraft, deploying bombers only when absolutely necessary.
+
+Often times, Escort Carriers lack an island superstructure, allowing them to field aircraft with a wide wingspawn on their small flight decks.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers]
