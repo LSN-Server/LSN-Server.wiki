@@ -23,9 +23,8 @@ Pictured: IPR-operated River Monitor in the Mississippi River.
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+Just strap on the biggest gun you can. It's a floating boomstick
 
 == See Also ==
 
-* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[SHIP SUBTYPE]
-* OTHER LINKS MENTIONED
+* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destoyers]
