@@ -10,7 +10,7 @@ Destroyer Classes include:
 * LINK[Missile Destroyer] (DDG)
 * LINK[Submarine] (SS)
 * https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Modern)[Frigate (Modern)] (FFG)
-* LINK[River Monitor] (RM)
+* https://github.com/LampFucker/LSN-Server/wiki/River-Monitor[River Monitor] (RM)
 
 
 == See Also ==
