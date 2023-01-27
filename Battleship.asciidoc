@@ -20,7 +20,19 @@ Pictured: Fleet of SSS Arbalest Dreadnoughts
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+Battleships tend to be one of the simplest classes to build. Simply just build a large vessel that can fire to either broadside. However, with the primary threat of aircraft, there are several schools of thought on how much weaponry to allocate for offense (against ships) and defense (against aircraft)
+
+=== 5-Turret ===
+
+5-Turret designs tend to be the most common turret arrangement for Battleships. Either in a ABC-XY (similar to IPR - Lucifer) Arrangement or a AB-Q-XY (Similar to the Real-world Battleship _Texas_) Arrangement. Other designs with moderate success are those based off the Real-world battleships _Kaiser_ and _Konig_.
+
+This layout allows an even balance between offensive and defensive armaments.
+
+=== 4-Turret ===
+
+Also high in popularity are 4-Turret arrangements, based on the Real-world Standard Battleships, which lie in an AB-XY fashion. These ships tend to sacrifice anti-ship firepower for more defensive weapons. These ships see the most success in events where aircraft are a major threat, allowing them to better cover allies (and themselves) with AA fire.
+
+Often times, these ships use 100mm or 200mm Dual-Purpose Secondary Armaments to help close the anti-ship firepower gap with other types of arrangements without sacrificing AA effectiveness. 
 
 == See Also ==
 
