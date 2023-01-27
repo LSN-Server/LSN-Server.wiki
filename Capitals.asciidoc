@@ -8,7 +8,7 @@ Capital classes include:
 
 * https://github.com/LampFucker/LSN-Server/wiki/Battlecruiser[Battlecruiser] (BC)
 * https://github.com/LampFucker/LSN-Server/wiki/Battleship[Battleship] (BB)
-* LINK[Flagship] (FS)
+* https://github.com/LampFucker/LSN-Server/wiki/Flagship[Flagship] (FS)
 
 == See Also ==
 
