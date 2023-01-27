@@ -1,0 +1,30 @@
+== Titan (TC) ==
+
+**ATTENTION: This class is limited to Titan Brawls and specific events ONLY**
+
+Titans are a larger extension on capital classes, often consisting double the armament and size of any other type. As such, these ships represent a major threat and only can be taken out by strong teamwork, or another Titan.
+
+image::https://user-images.githubusercontent.com/118129493/215002202-fe0fe754-60cd-4e97-b399-b1b9becbd04a.jpg[Maelstrom in open waters]
+Pictured: _Maelstrom_ in open waters.
+
+== Stats ==
+
+* Abbreviation: TC
+* Block Count (Large Grid): 15000-25000
+* Max Speed: 30m/s
+* Max Weapon Caliber: 500mm (20in)
+//* Max Non-Forward Engines (Per Side): XX
+* Weapon Points: 8000pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: NONE
+
+== Usage ==
+
+Just make an upscaled capital. I have no idea how so many people fuck this up
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
+//* OTHER LINKS MENTIONED
