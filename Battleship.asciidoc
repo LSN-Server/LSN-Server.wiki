@@ -1,0 +1,27 @@
+== Battleship (BB) ==
+
+Battleships are generally the largest ship available to a team and also are the most common type of capitals available to players. Balancing out the speed, size, and firepower of other classes, a Battleship tends to be a team's spearhead.
+
+image::https://user-images.githubusercontent.com/118129493/214992039-834a297a-a899-4acb-a4b7-97534991895a.jpg[Fleet of SSS Arbalest Dreadnoughts]
+Pictured: Fleet of SSS Arbalest Dreadnoughts
+
+== Stats ==
+
+* Abbreviation: BB
+* Block Count (Large Grid): 11000-13000
+* Max Speed: 45m/s
+* Max Weapon Caliber: 500mm (20in)
+* Max Non-Forward Engines (Per Side): 20
+* Weapon Points: 3800pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: NONE
+
+== Usage ==
+
+USAGE/DESIGN TIPS
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
