@@ -1,0 +1,31 @@
+== Hypercarrier (HCVN) ==
+
+**ATTENTION: This class is limited to Titan Brawls and specific events ONLY**
+
+Hypercarriers represent the ultimate in carrier technology and as such, surpass supercarriers in every single way.
+
+image::https://user-images.githubusercontent.com/118129493/212196205-529989d0-0204-4aa8-a19a-da27d19b94c1.png[IPR - Giga Chad at anchor]
+Pictured: IPR - Giga Chad at anchor.
+
+== Stats ==
+
+* Abbreviation: HCVN
+* Block Count (Large Grid): 40000-50000
+* Max Speed: 55m/s
+* Max Weapon Caliber: 300mm (12in)
+//* Max Non-Forward Engines (Per Side): XX
+* Weapon Points: 4000pts
+* Projector Allowed: TRUE
+* Can Capture Zones: TRUE
+* Can be Unmanned: TRUE
+* Exclusive Weapons: NONE
+* Aircraft Types: Fighters/Scouts (x50), Bombers/Attack Aircraft (x10)
+
+== Usage ==
+
+Like https://github.com/LampFucker/LSN-Server/wiki/Supercarrier[Supercarriers], Hypercarriers are best used as the center of an attack, able to inflict severe damage on all surface targets. It is also a good idea to give them wide flight decks and large hangars, so they can properly land and launch extremely large aircraft.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers]
+//* OTHER LINKS MENTIONED
