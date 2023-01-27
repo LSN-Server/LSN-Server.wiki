@@ -12,7 +12,7 @@ Capital classes include:
 
 == See Also ==
 
-* LINK[Titan] (TC)
+* https://github.com/LampFucker/LSN-Server/wiki/Titan[Titan] (TC)
 * https://github.com/LampFucker/LSN-Server/wiki/Pocket-Battleship[Pocket Battleship] (BBP)
 //* LINK[Frigate (Sail)] (FSA)
 //* LINK[Galleon] (GA)
