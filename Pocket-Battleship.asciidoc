@@ -30,4 +30,4 @@ Instead, use the cover of allies to maximize your effectiveness.
 
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
 * https://github.com/LampFucker/LSN-Server/wiki/Battlecruiser[Battlecruiser]
-* LINK[Battleship]
+* https://github.com/LampFucker/LSN-Server/wiki/Battleship[Battleship]
