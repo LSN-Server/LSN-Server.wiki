@@ -2,6 +2,8 @@
 
 Support Ships are a wide category of smaller vessels that provide unique capabilities to a fleet. However, due to their small size, they are only useful in a supporting role.
 
+All Classes of this category can spawn:
+
 * 2x Scout Aircraft
 
 == Classes ==
