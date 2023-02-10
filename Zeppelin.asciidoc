@@ -17,7 +17,7 @@ Zeppelins are a unique class, for they are the only Large-Grid class that has th
 * Projector Allowed: False
 * Can Capture Zones: FALSE
 * Can be Unmanned: FALSE
-* Exclusive Weapons: All LINK[Strategic Bomber] Weapons
+* Exclusive Weapons: Conventional Bombs, Air-to-Ground Missiles, Nuclear Bombs
 * Armor: May only use light armor. No heavy or composite armor schemes are allowed for this class
 
 == Usage ==
