@@ -29,4 +29,4 @@ It is also popular to use destroyer-leaders in an Anti-Aircraft role, using a mi
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers (Subtype)]
-* https://github.com/LampFucker/LSN-Server/wiki/Destroyer[Destroyer (Class)]
+* https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer (Class)]
