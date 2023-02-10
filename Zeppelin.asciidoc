@@ -1,4 +1,4 @@
-== Zeppelin (Z) ==
+== Zeppelin ==
 
 **ATTENTION: This Class is an optional substitute for a https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer] Spawn**
 
@@ -8,7 +8,6 @@ Zeppelins are a unique class, for they are the only Large-Grid class that has th
 
 == Stats ==
 
-* Abbreviation: Z
 * Block Count (Large Grid): 1000-6000
 * Max Speed: 70m/s
 * Max Weapon Caliber: 203mm (8in)
