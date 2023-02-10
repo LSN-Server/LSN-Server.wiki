@@ -23,8 +23,6 @@ Pictured: _Dumpy_ in open waters
 
 As a support ship, you should be careful of engaging in combat with larger vessels. Instead, you should focus on providing repairs and fitting the best possible welder to your ship.
 
-Additionally, you get access to two Scout Aircraft, which will allow you to help your allies look for targets.
-
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support ships]
