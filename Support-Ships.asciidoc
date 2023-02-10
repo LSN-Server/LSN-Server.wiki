@@ -11,7 +11,7 @@ Support Ships are a wide category of smaller vessels that provide unique capabil
 Support classes include:
 
 * LINK[Frigate (Missile)] (FR)
-* LINK[Corvette] (CO)
+* https://github.com/LampFucker/LSN-Server/wiki/Corvette[Corvette] (CO)
 * https://github.com/LampFucker/LSN-Server/wiki/Minelayer[Minelayer] (ML)
 * https://github.com/LampFucker/LSN-Server/wiki/Landing-Craft[Landing Craft] (LC)
 * LINK[Cargo Ship] (CS)
