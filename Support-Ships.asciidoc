@@ -13,7 +13,7 @@ Support classes include:
 * LINK[Frigate (Missile)] (FR)
 * LINK[Corvette] (CO)
 * https://github.com/LampFucker/LSN-Server/wiki/Minelayer[Minelayer] (ML)
-* LINK[Landing Craft] (LC)
+* https://github.com/LampFucker/LSN-Server/wiki/Landing-Craft[Landing Craft] (LC)
 * LINK[Hovercraft Carrier] (HCC)
 * LINK[Cargo Ship] (CS)
 * https://github.com/LampFucker/LSN-Server/wiki/Repair-Ship[Repair Ship] (RS)
