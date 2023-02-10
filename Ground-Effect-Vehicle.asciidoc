@@ -18,6 +18,7 @@ Pictured: All known GEVs on Naval Nexus Runway (as of 1/26/23)
 * Can Capture Zones: FALSE
 * Can be Unmanned: FALSE
 * Exclusive Weapons: Bombs, Air-to-Ground Missiles
+* Exclusive Blocks: Hover Engines
 
 == Usage ==
 
