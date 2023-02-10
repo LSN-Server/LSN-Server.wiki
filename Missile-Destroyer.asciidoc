@@ -13,9 +13,9 @@ Pictured: IPR - Steamer in open waters.
 * Max Weapon Caliber: 150mm (6in)
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1000pts
-* Projector Allowed: TRUE
-* Can Capture Zones: FALSE
-* Can be Unmanned: FALSE
+* Projector Allowed: FALSE
+* Can Capture Zones: TRUE
+* Can be Unmanned: TRUE
 * Exclusive Weapons: Longbows, VLS at 150pts, Vanilla Missile Turrets, Vanilla Rocket Launchers.
 
 == Usage ==
