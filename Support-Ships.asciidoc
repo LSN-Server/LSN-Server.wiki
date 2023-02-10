@@ -14,12 +14,12 @@ Support classes include:
 * LINK[Corvette] (CO)
 * LINK[Minelayer] (ML)
 * LINK[Landing Craft] (LC)
+* LINK[Hovercraft Carrier] (HCC)
 * LINK[Cargo Ship] (CS)
 * LINK[Repair Ship] (RS)
 * LINK[Patrol Boat] (PT)
 * LINK[Scout Vessel] (SV)
 * LINK[Hovercraft] (HC)
-* LINK[Hovercraft Carrier] (HCC)
 * LINK[Dwarf Submarine] (DS)
 
 == See Also ==
