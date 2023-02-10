@@ -1,6 +1,6 @@
 == Battlecruiser (BC) ==
 
-Battlecruisers are lighter, faster capitals (as opposed to LINK[Battleships]). They emphasize speed and cruiser-hunting abilities over firepower. As such, they tend to be seen as "Light Battleships".
+Battlecruisers are lighter, faster capitals (as opposed to https://github.com/LampFucker/LSN-Server/wiki/Battleship[Battleships]). They emphasize speed and cruiser-hunting abilities over firepower. As such, they tend to be seen as "Light Battleships".
 
 image::https://user-images.githubusercontent.com/118129493/212500946-6c08ddec-acde-44cc-8786-eaeeabd05903.jpg[Arcum II in open waters]
 Pictured: _Arcum II_ in open waters.
@@ -31,4 +31,3 @@ Most Battlecruisers use either 5 or 6 400mm (16in) turrets. However, armaments c
 * https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
 * https://github.com/LampFucker/LSN-Server/wiki/Pocket-Battleship[Pocket Battleship]
-* LINK[Battleships]
