@@ -1,0 +1,30 @@
+== Cargo Ship (CS) ==
+
+Cargo Ships are large decoy ships useful for posing as combat vessels. They also sometimes are used for objectives.
+
+image::https://user-images.githubusercontent.com/118129493/218222978-15fb2943-f5cf-471d-a8c1-986081942288.jpg[Meat Packer in open Waters]
+Pictured: _Meat Packer_ in open Waters
+//(None Pictured)
+
+== Stats ==
+
+* Abbreviation: CS
+* Block Count (Large Grid): 0-20000
+* Max Speed: 30m/s
+* Max Weapon Caliber: 100mm (4in)
+* Max Non-Forward Engines (Per Side): 2
+* Weapon Points: 200pts
+* Projector Allowed: FALSE
+* Can Capture Zones: FALSE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: NONE
+
+== Usage ==
+
+It's a cargo ship. it's not really useful.
+
+//Additionally, you get access to two Scout Aircraft, which will allow you to help your allies look for targets.
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support ships]
+//* OTHER LINKS MENTIONED
