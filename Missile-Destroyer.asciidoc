@@ -1,0 +1,30 @@
+== Missile Destroyer (DDG) ==
+
+Missile Destroyers are small, nimble missile-armed craft useful for engaging targets with limited air defense. Despite their utility, they are often weaker against similarly-sized ships, and may need protection.
+
+image::https://user-images.githubusercontent.com/118129493/218003104-d0d4ac61-e00a-4a01-9a2c-32f70a9a27da.jpg[IPR - Steamer in open waters]
+Pictured: IPR - Steamer in open waters.
+
+== Stats ==
+
+* Abbreviation: DDG
+* Block Count (Large Grid): 2000-4000
+* Max Speed: 60m/s
+* Max Weapon Caliber: 150mm (6in)
+* Max Non-Forward Engines (Per Side): 6
+* Weapon Points: 1000pts
+* Projector Allowed: TRUE
+* Can Capture Zones: FALSE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: Longbows, VLS at 150pts, Vanilla Missile Turrets, Vanilla Rocket Launchers.
+
+== Usage ==
+
+Missile Destroyers excel in destroying ships with limited to no AA defense. Because of this utility, it may be tempting to carry as many missiles as possible. However, it is recommended to only carry 6-8 missiles, as any opposing destroyer will make short work of you if you have no AA defense.
+
+It's basically the ultimate AA vibe check.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
+//* OTHER LINKS MENTIONED
