@@ -9,7 +9,6 @@ Pictured: All known GEVs on Naval Nexus Runway (as of 1/26/23)
 
 == Stats ==
 
-* Abbreviation: CHG
 * Block Count (Small Grid): 1500-10000
 * Max Speed: 200m/s
 //* Max Non-Forward Engines (Per Side): 12
