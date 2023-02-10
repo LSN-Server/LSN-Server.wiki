@@ -1,0 +1,32 @@
+== Submarine (SS) ==
+
+Submarines specialize in stealth attack against a hardened enemy force. As such, they get access to missiles, stealth drives, and the ability to submerge beneath the waves.
+
+image::https://user-images.githubusercontent.com/118129493/218005742-b708320c-1df8-4d85-8e42-bf5670c63958.jpg[Broban U-boat while submerged]
+Pictured: Broban U-boat while submerged.
+
+== Stats ==
+
+* Abbreviation: SS
+* Block Count (Large Grid): 500-5000
+* Max Speed (surfaced): 55m/s
+* Max Speed (Submerged): 40m/s
+* Max Weapon Caliber: 203mm (8in)
+* Max Non-Forward Engines (Per Side): 6
+* Weapon Points: 1000pts
+* Projector Allowed: FALSE
+* Can Capture Zones: TRUE
+* Can be Unmanned: TRUE
+* Exclusive Weapons: Longbows, VLS at 150pts, Vanilla Missile Turrets, Vanilla Rocket Launchers.
+* Exclusive Blocks: Stealth Drive (and 8x heat sinks included)
+
+== Usage ==
+
+Submarines specialize in using stealth drives and missiles to sneak up on larger ships. It is highly recommended to max out on stealth capabilities and to carry missiles in a similar fashion to a https://github.com/LampFucker/LSN-Server/wiki/Missile-Destroyer[Missile Destroyer].
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
+* https://github.com/LampFucker/LSN-Server/wiki/Submarine-Carrier[Submarine Carrier]
+* https://github.com/LampFucker/LSN-Server/wiki/Missile-Destroyer[Missile Destroyer]
+//* OTHER LINKS MENTIONED
