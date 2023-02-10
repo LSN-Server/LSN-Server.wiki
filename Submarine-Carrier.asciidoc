@@ -33,4 +33,4 @@ While not effective at sinking ships, it is great for defending allied ships and
 
 * https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers (Subtype)]
 * https://github.com/LampFucker/LSN-Server/wiki/Battlecarriers[Battlecarrier]
-* SUB
+* https://github.com/LampFucker/LSN-Server/wiki/Submarine[Submarine]
