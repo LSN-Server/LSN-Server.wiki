@@ -4,4 +4,4 @@
 
 * https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Modern)[Frigate (Modern)]: A https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyer] substitute that uses abnormally large 300mm (12in) guns
 * LINK[Frigate (Missile)]: A small https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ship] that can carry various AA Missiles at a Discounted cost
-* LINK[Frigate (Sail)]: A large sailing vessel roughly equivalent to a https://github.com/LampFucker/LSN-Server/wiki/Battlecruiser[Battlecruiser]. It is capped at 150mm (6in) maximum gun caliber.
+//* LINK[Frigate (Sail)]: A large sailing vessel roughly equivalent to a https://github.com/LampFucker/LSN-Server/wiki/Battlecruiser[Battlecruiser]. It is //capped at 150mm (6in) maximum gun caliber.
