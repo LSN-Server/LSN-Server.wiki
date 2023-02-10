@@ -16,7 +16,7 @@ Pictured: TIN - Hephaestus with a XV-708 fly-by
 * Projector Allowed: TRUE
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
-* Exclusive Weapons: Astraeus, Poseidon, Longbow, VLS at 150pts, Vanilla Missile Turrets, Vanilla Rocket Launchers, Hyperion(WIP).
+* Exclusive Weapons: Astraeus, Poseidon, Longbow, VLS at 150pts, Hyperion(WIP).
 
 == Usage ==
 
