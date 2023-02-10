@@ -1,0 +1,29 @@
+== Minelayer (ML) ==
+
+These ships are small vessels that specialize in denying access to areas through the use of mines
+
+//image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
+//Pictured: IMG Desc.
+[None Pictured]
+
+== Stats ==
+
+* Abbreviation: ML
+* Block Count (Large Grid): 0-1500
+* Max Speed: 70m/s
+* Max Weapon Caliber: 150mm (6in)
+* Max Non-Forward Engines (Per Side): 2
+* Weapon Points: 400pts
+* Projector Allowed: FALSE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: Sea Mines
+
+== Usage ==
+
+USAGE/DESIGN TIPS
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Support-ships[Support ships]
+* OTHER LINKS MENTIONED
