@@ -8,7 +8,7 @@ Pictured: UES - Frontline in transit
 
 == Stats ==
 
-* Abbreviation: RS
+* Abbreviation: LC
 * Block Count (Large Grid): 0-5000
 * Max Speed: 70m/s
 * Max Weapon Caliber: 100mm (4in)
@@ -17,6 +17,7 @@ Pictured: UES - Frontline in transit
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
+* Exclusive Weapons: NONE
 
 == Usage ==
 
