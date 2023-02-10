@@ -16,7 +16,7 @@ Pictured: IPR - Goose.
 * Projector Allowed: FALSE
 * Can Capture Zones: FALSE
 * Can be Unmanned: FALSE
-* Exclusive Weapons: Air-to-Air Missiles
+* Exclusive Weapons: AIM-7D Missile
 * Exclusive Blocks: Hover Engines
 
 == Usage ==
