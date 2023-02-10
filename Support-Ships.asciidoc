@@ -16,7 +16,7 @@ Support classes include:
 * LINK[Landing Craft] (LC)
 * LINK[Hovercraft Carrier] (HCC)
 * LINK[Cargo Ship] (CS)
-* LINK[Repair Ship] (RS)
+* https://github.com/LampFucker/LSN-Server/wiki/Repair-Ship[Repair Ship] (RS)
 * LINK[Patrol Boat] (PT)
 * LINK[Scout Vessel] (SV)
 * https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercraft] (HC)
