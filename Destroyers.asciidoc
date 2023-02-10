@@ -20,5 +20,5 @@ Destroyer Classes include:
 
 
 == See Also ==
-* LINK[Zeppelin]
+* https://github.com/LampFucker/LSN-Server/wiki/Zeppelin[Zeppelin]
 //* LINK[Schooner] (SH)
