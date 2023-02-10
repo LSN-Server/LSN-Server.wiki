@@ -26,3 +26,4 @@ It is often best to build a GEV similar to how a bomber with missiles would be b
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
+* https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercraft]
