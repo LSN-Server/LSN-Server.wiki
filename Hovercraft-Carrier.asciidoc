@@ -4,9 +4,9 @@
 
 Hovercraft carriers are a lighter, faster alternative to a landing craft
 
-image::https://user-images.githubusercontent.com/118129493/218193763-e3828eac-4ad9-43f7-8828-e6caa52d6518.jpg[UES - Frontline in transit]
-Pictured: UES - Frontline in transit
-//(None Pictured)
+//image::https://user-images.githubusercontent.com/118129493/218193763-e3828eac-4ad9-43f7-8828-e6caa52d6518.jpg[UES - Frontline in transit]
+//Pictured: UES - Frontline in transit
+(None Pictured)
 
 == Stats ==
 
@@ -22,7 +22,7 @@ Pictured: UES - Frontline in transit
 
 == Usage ==
 
-Generally, with a landing craft it is best to rush a landing zone and deploy tanks as fast as possible
+Generally, with a hovercraft carrier it is best to rush a landing zone and deploy tanks as fast as possible
 
 == See Also ==
 
