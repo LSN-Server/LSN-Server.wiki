@@ -1,0 +1,31 @@
+== Corvette (CO) ==
+
+Corvettes are small support ships that specialize in providing anti-aircraft fire support to allied ships. As such, they get point reductions for some AA weapons.
+
+image::https://user-images.githubusercontent.com/118129493/218222674-ba4591c3-6999-4a10-a56e-d6993a416054.jpg[UES - Frontline]
+Pictured: UES - Frontline
+//(None Pictured)
+
+== Stats ==
+
+* Abbreviation: CO
+* Block Count (Large Grid): 1000-2000
+* Max Speed: 70m/s
+* Max Weapon Caliber: 150mm (6in)
+* Max Non-Forward Engines (Per Side): 2
+* Weapon Points: 600pts
+* Projector Allowed: FALSE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Weapons: Phalanx (at 75pts)
+
+== Usage ==
+
+As an anti-aircraft barge, it is useful to sit near larger ships and protect them from aircraft and missiles.
+
+Additionally, you get access to two Scout Aircraft, which will allow you to help your allies look for targets.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support ships]
+//* OTHER LINKS MENTIONED
