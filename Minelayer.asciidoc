@@ -28,4 +28,4 @@ Additionally, you get access to two Scout Aircraft, which will allow you to help
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support ships]
-* OTHER LINKS MENTIONED
+//* OTHER LINKS MENTIONED
