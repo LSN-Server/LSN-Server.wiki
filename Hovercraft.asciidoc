@@ -8,7 +8,7 @@ Pictured: IPR - Goose.
 == Stats ==
 
 * Abbreviation: HC
-* Block Count (Large Grid): 0-1500
+* Block Count (Small Grid): 0-1500
 * Max Speed: 200m/s
 //* Max Weapon Caliber: XXXmm (XXin)
 * Max Non-Forward Engines (Per Side): 2
