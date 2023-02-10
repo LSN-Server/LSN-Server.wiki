@@ -27,4 +27,5 @@ This class is relatively untested. There are a variety of theories on how to eff
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
+* LINK[Strategic Bomber]
 //* OTHER LINKS MENTIONED
