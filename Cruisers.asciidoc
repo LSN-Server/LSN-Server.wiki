@@ -20,7 +20,7 @@ Cruiser classes include:
 
 == See Also ==
 
-* https://github.com/LampFucker/LSN-Server/wiki/Ground-Effect-Vehicle[Ground Effect Vehicle] (GEV)
+* https://github.com/LampFucker/LSN-Server/wiki/Ground-Effect-Vehicle[Ground Effect Vehicle]
 //* LINK[Brig] (BR)
 //* LINK[Bargue] (BG)
 * https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Modern)[Frigate (Modern)] (FFG)
