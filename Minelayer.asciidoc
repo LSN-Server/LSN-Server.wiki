@@ -4,7 +4,7 @@ These ships are small vessels that specialize in denying access to areas through
 
 //image::https://user-images.githubusercontent.com/118129493/211918261-3385bb7d-5df9-427b-9d58-1ac05f18f3e1.jpg[IMG Desc.]
 //Pictured: IMG Desc.
-[None Pictured]
+(None Pictured)
 
 == Stats ==
 
@@ -21,9 +21,11 @@ These ships are small vessels that specialize in denying access to areas through
 
 == Usage ==
 
-USAGE/DESIGN TIPS
+since you specialize in sea mines, it is likely best that you make your minelayer able to carry as many as possible. This will allow you to make the greatest possible effect on the battle. It is also recommended, as a support ship to stay away from most combat, as you are easy to pick off.
+
+Additionally, you get access to two Scout Aircraft, which will allow you to help your allies look for targets.
 
 == See Also ==
 
-* https://github.com/LampFucker/LSN-Server/wiki/Support-ships[Support ships]
+* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support ships]
 * OTHER LINKS MENTIONED
