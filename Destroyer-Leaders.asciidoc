@@ -15,7 +15,7 @@ Pictured: TIN - Vinca in dock at the Naval Nexus
 * Weapon Points: 1600pts
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
-* Can be Unmanned: FALSE
+* Can be Unmanned: TRUE
 * Exclusive Weapons: Custom Torpedoes
 
 == Usage ==
