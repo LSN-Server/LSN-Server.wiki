@@ -2,7 +2,7 @@
 
 Destroyers are the smallest frontline combatants in Naval Events. Their firepower makes them a worthy threat to most vessels, but their small size renders them at a disadvantage to larger vessels (like https://github.com/LampFucker/LSN-Server/wiki/Cruisers[cruisers]). Despite this, their expendable and flexible nature makes them a vital component of any team's fleet.
 
-All Classes of this Ccategory can spawn:
+All Classes of this category can spawn:
 
 * 2x Helicopters
 * 2x Scout Aircraft
