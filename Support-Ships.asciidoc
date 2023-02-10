@@ -19,7 +19,7 @@ Support classes include:
 * LINK[Repair Ship] (RS)
 * LINK[Patrol Boat] (PT)
 * LINK[Scout Vessel] (SV)
-* LINK[Hovercraft] (HC)
+* https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercraft] (HC)
 * LINK[Dwarf Submarine] (DS)
 
 == See Also ==
