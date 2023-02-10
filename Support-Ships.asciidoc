@@ -14,7 +14,7 @@ Support classes include:
 * https://github.com/LampFucker/LSN-Server/wiki/Corvette[Corvette] (CO)
 * https://github.com/LampFucker/LSN-Server/wiki/Minelayer[Minelayer] (ML)
 * https://github.com/LampFucker/LSN-Server/wiki/Landing-Craft[Landing Craft] (LC)
-* LINK[Cargo Ship] (CS)
+* https://github.com/LampFucker/LSN-Server/wiki/Cargo-Ship[Cargo Ship] (CS)
 * https://github.com/LampFucker/LSN-Server/wiki/Repair-Ship[Repair Ship] (RS)
 * LINK[Patrol Boat] (PT)
 * LINK[Scout Vessel] (SV)
