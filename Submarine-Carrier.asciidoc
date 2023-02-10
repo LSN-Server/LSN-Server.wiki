@@ -11,7 +11,8 @@ Pictured: _Submissive and Submersive_ in the English Channel
 
 * Abbreviation: SCV
 * Block Count (Large Grid): 3000-8000
-* Max Speed: 30m/s Submerged / 45m/s Surface
+* Max Speed (Surfaced): 45m/s
+* Max Speed (Submerged): 30m/s
 * Max Weapon Caliber: 100mm (4in)
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 400pts
