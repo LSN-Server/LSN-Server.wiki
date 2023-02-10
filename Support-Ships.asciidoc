@@ -15,6 +15,7 @@ Support classes include:
 * LINK[Patrol Boat] (PT)
 * LINK[Scout Vessel] (SV)
 * LINK[Hovercraft] (HC)
+* LINK[Hovercraft Carrier] (HCC)
 * LINK[Dwarf Submarine] (DS)
 
 == See Also ==
