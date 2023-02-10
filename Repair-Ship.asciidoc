@@ -13,7 +13,7 @@ Pictured: _Dumpy_ in open waters
 * Max Speed: 60m/s
 * Max Weapon Caliber: 100mm (4in)
 * Max Non-Forward Engines (Per Side): 2
-* Weapon Points: 400pts
+* Weapon Points: 200pts
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
