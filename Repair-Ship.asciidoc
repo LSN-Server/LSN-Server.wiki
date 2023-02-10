@@ -1,0 +1,31 @@
+== Repair Ship (RS) ==
+
+This category of ships is useful for assisting in battlefield repair on larger vessels
+
+image::https://user-images.githubusercontent.com/118129493/218187784-14b43a77-ea73-4556-b3f9-0dd0735511b6.jpg[Dumpy in open waters]
+Pictured: _Dumpy_ in open waters
+//(None Pictured)
+
+== Stats ==
+
+* Abbreviation: RS
+* Block Count (Large Grid): 0-5000
+* Max Speed: 60m/s
+* Max Weapon Caliber: 100mm (4in)
+* Max Non-Forward Engines (Per Side): 2
+* Weapon Points: 400pts
+* Projector Allowed: FALSE
+* Can Capture Zones: TRUE
+* Can be Unmanned: FALSE
+* Exclusive Blocks: 1x Welder (Any Type)
+
+== Usage ==
+
+As a support ship, you should be careful of engaging in combat with larger vessels. Instead, you should focus on providing repairs and fitting the best possible welder to your ship.
+
+Additionally, you get access to two Scout Aircraft, which will allow you to help your allies look for targets.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support ships]
+//* OTHER LINKS MENTIONED
