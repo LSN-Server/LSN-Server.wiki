@@ -4,7 +4,7 @@
 
 Zeppelins are a unique class, for they are the only Large-Grid class that has the ability to fly. Despite this, they have quite a lot of limitations. As such, it is best to treat them as "Super Bombers".
 
-[None Pictured]
+(None Pictured)
 
 == Stats ==
 
