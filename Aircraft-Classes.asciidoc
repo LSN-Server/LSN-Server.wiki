@@ -16,5 +16,4 @@ For aircraft, they can be divided into two different types:
 For aircraft that do not fit either category:
 
 * LINK[Cargo Plane] (CP)
-* LINK[Helicopter] (H)
 * LINK[Attack Aircraft] (A)
