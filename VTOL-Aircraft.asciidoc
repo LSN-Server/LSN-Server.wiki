@@ -1,0 +1,29 @@
+== VTOL Aircraft (V) ==
+
+VTOL aircraft are lighter alternatives to traditional LINK[Fighters] that can take off vertically.
+
+image::https://user-images.githubusercontent.com/118129493/222851387-28c83691-82a8-42bf-a001-3bc354bb9787.jpg[AF-12 Hovering over Naval Nexus]
+Pictured: AF-12 Hovering over Naval Nexus.
+
+== Stats ==
+
+* Abbreviation: V
+* Block Count (Small Grid): 0-1000
+//* Max Speed: XXm/s
+//* Max Weapon Caliber: XXXmm (XXin)
+//* Max Non-Forward Engines (Per Side): XX
+* Weapon Points: 80pts
+//* Projector Allowed: BOOL
+//* Can Capture Zones: BOOL
+* Can be Unmanned: FALSE
+* Exclusive Weapons: AIM-7, AIM-9, AIM-54, AIM-120
+* Other Notes: may have upwards facing thrust
+
+== Usage ==
+
+VTOL fighters are generally capable of fighting against other fighters and aircraft. However, their added utility and low weight makes them match well with https://github.com/LampFucker/LSN-Server/wiki/Battlecarriers[Battlecarriers]. Because of this, sometimes VTOL aircraft can be armed with rockets and used as tiny bomber aircraft to make up for the weaknesses of a battlecarrier.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
+//* OTHER LINKS MENTIONED
