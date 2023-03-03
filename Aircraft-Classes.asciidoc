@@ -1,0 +1,20 @@
+== Aircraft Classes ==
+
+For events, aircraft often make up an integral part of a fleet action.
+
+Here, we will discuss them and give brief descriptions for each class.
+
+=== Types ===
+
+For Aircraft, they can be divided into two different types:
+
+* LINK[Fighters]
+* LINK[Bombers]
+
+=== Misc. Aircraft ===
+
+for Aircraft that do not fit any type:
+
+* LINK[Cargo Plane] (CP)
+* LINK[Helicopter] (H)
+* LINK[Attack Aircraft] (A)
