@@ -13,7 +13,7 @@ For Aircraft, they can be divided into two different types:
 
 === Misc. Aircraft ===
 
-for Aircraft that do not fit any type:
+for Aircraft that do not fit either category:
 
 * LINK[Cargo Plane] (CP)
 * LINK[Helicopter] (H)
