@@ -26,5 +26,5 @@ If you encounter enemy aircraft, it is recommended to run as there usually is li
 
 == See Also ==
 
-* https://github.com/LampFucker/LSN-Server/wiki/Fighter-(Subtype)[Fighters]
+* https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
 //* OTHER LINKS MENTIONED
