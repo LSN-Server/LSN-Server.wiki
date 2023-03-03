@@ -2,7 +2,7 @@
 
 **ATTENTION: This is a type of ship for experienced builders. It is not a ship of its own but instead replaces the ship it is based on.**
 
-Battlecarriers are a phenomenon that arose in respect to rules regarding VTOL aircraft. While most aircraft have to be launched from a dedicated carrier class, VTOL aircraft, scout aircraft, and helicopters are not limited to exclusively dedicated carriers, and have been expanded to other types of ships.
+Battlecarriers are a phenomenon that arose in respect to rules regarding VTOL aircraft. While most aircraft have to be launched from a dedicated carrier class, VTOL aircraft, https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[scout aircraft], and helicopters are not limited to exclusively dedicated carriers, and have been expanded to other types of ships.
 
 Battlecarriers allow a player to combine the advantages of a traditional surface warship (such as a https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruiser]), with the ability of carriers to provide fighter cover.
 
