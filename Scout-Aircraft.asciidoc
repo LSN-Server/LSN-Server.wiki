@@ -2,6 +2,8 @@
 
 Scout Aircraft are small, lightly armed aircraft designed to be launched from a variety of ships and bases for following enemy movements.
 
+Sometimes referred to as "Spotters", they also are great for deploying off of larger ships.
+
 image::https://user-images.githubusercontent.com/118129493/222843421-91e0683a-e5ee-48d2-a641-0034f86811d5.jpg[D - Shershen in flight]
 Pictured: D - Shershen in flight.
 
