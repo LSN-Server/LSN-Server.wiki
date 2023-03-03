@@ -19,7 +19,7 @@ Pictured: IPR - Giga Chad at anchor.
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
-* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters] (x50), Bombers/Attack Aircraft (x10)
+* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters] (x50), Bombers/ https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[Attack Aircraft] (x10)
 
 == Usage ==
 
