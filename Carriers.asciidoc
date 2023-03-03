@@ -4,6 +4,11 @@ Carriers have the unique ability to spawn a wide variety of aircraft.
 
 With such abilities, carriers often become the most potent ship available to a team, able to strike from anywhere at any time with devastating power. However, carriers are often weak and can be sunk by sneak attack, other carriers, or a team breakdown easily.
 
+All Classes of this category can spawn:
+
+* 2x [LINK]Scout Boats
+* 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
+* Aircraft (type and quantity will be discussed on a class-by-class basis)
 == Classes ==
 
 Carrier classes include:
