@@ -6,14 +6,14 @@ Here, we will discuss them and give brief descriptions for each class.
 
 === Types ===
 
-For Aircraft, they can be divided into two different types:
+For aircraft, they can be divided into two different types:
 
 * LINK[Fighters]
 * LINK[Bombers]
 
 === Misc. Aircraft ===
 
-for Aircraft that do not fit either category:
+For aircraft that do not fit either category:
 
 * LINK[Cargo Plane] (CP)
 * LINK[Helicopter] (H)
