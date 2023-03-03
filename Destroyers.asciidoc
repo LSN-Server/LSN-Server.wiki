@@ -5,7 +5,7 @@ Destroyers are the smallest frontline combatants in Naval Events. Their firepowe
 All Classes of this category can spawn:
 
 * 2x Helicopters
-* 2x Scout Aircraft
+* 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
 * 2x Scout Boats
 
 == Classes ==
