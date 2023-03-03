@@ -5,7 +5,7 @@ Capitals are the highest concentration of firepower in LSN naval events. Able to
 All Classes of this category can spawn:
 
 * 2x Helicopters
-* 2x Scout Aircraft
+* 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
 * 2x [LINK]Scout Boats
 * 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
 
