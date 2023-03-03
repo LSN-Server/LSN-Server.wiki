@@ -23,7 +23,7 @@ Pictured: UES - Frontline
 
 As an anti-aircraft barge, it is useful to sit near larger ships and protect them from aircraft and missiles.
 
-Additionally, you get access to two Scout Aircraft, which will allow you to help your allies look for targets.
+Additionally, you get access to two https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft], which will allow you to help your allies look for targets.
 
 == See Also ==
 
