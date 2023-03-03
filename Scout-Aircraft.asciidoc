@@ -17,6 +17,7 @@ Pictured: D - Shershen in flight.
 //* Can Capture Zones: BOOL
 * Can be Unmanned: FALSE
 * Exclusive Weapons: NONE
+* Other Notes: Can only use guns
 
 == Usage ==
 
