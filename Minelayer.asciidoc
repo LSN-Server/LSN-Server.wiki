@@ -23,7 +23,7 @@ These ships are small vessels that specialize in denying access to areas through
 
 since you specialize in sea mines, it is likely best that you make your minelayer able to carry as many as possible. This will allow you to make the greatest possible effect on the battle. It is also recommended, as a support ship to stay away from most combat, as you are easy to pick off.
 
-Additionally, you get access to two Scout Aircraft, which will allow you to help your allies look for targets.
+Additionally, you get access to two https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft], which will allow you to help your allies look for targets.
 
 == See Also ==
 
