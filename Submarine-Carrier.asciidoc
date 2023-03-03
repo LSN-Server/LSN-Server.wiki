@@ -21,7 +21,7 @@ Pictured: _Submissive and Submersive_ in the English Channel
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
 * Exclusive Blocks: Stealth Drive (and 8x heat sinks included)
-* Aircraft Types: Fighter/Scout (x10)
+* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighter] (x10)
 
 == Usage ==
 
