@@ -2,10 +2,11 @@ Welcome to our LSN event homepage! Here you will have resources for rules and li
 
 == Event Rules ==
 
-Check out LINK A for our naval event rules!
+Check out LINK A for our naval event LINK[rules]!
 
 == Event Classes ==
 
 To see our Event Classes, check out these links below:
 
-For https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes] go here!
+* For https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes] go here!
+* For LINK[Aircraft Classes] go here!
