@@ -18,4 +18,4 @@ For aircraft, they can be divided into two different types:
 For aircraft that do not fit either category:
 
 * LINK[Cargo Plane] (CP)
-* LINK[Attack Aircraft] (A)
+* https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[Attack Aircraft] (A)
