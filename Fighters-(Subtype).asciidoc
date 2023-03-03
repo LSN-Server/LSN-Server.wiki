@@ -2,7 +2,7 @@
 
 Fighters are aircraft that specialize in engaging other aircraft and tracking enemy forces. Fighters tend to be the smallest and most maneuverable aircraft classes available.
 
-=== Classes ===
+== Classes ==
 
 * LINK[Fighter (Class)] (F)
 * LINK[Stealth Fighter] (SF)
