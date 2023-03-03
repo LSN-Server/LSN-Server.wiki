@@ -20,7 +20,7 @@ Pictured: TIN - Zweihänder in open waters.
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
 * Aircraft Types: Fighters/Scouts (x24), Bombers/ https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[Attack Aircraft] (x6)
-[
+
 == Usage ==
 
 Supercarriers are best used as the center of an attack, able to inflict severe damage on all surface targets. It is also a good idea to give them wide flight decks and large hangars, so they can properly land and launch extremely large aircraft.
