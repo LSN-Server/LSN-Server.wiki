@@ -8,4 +8,4 @@ Fighters are aircraft that specialize in engaging other aircraft and tracking en
 * LINK[Stealth Fighter (SF)]
 * LINK[Primary Drone (XQ)]
 * LINK[VTOL (V)]
-* https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft (S)
+* https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft (S)]
