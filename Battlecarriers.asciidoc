@@ -13,7 +13,7 @@ Pictured: TIN - Raxa outside the McNavalAcademy™. Note the large caliber guns 
 
 While the term "Battlecarrier" implies a mix between https://github.com/LampFucker/LSN-Server/wiki/Battleship[Battleship] and https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carrier], the term also refers to any hybridization between a surface warship and a carrier.
 
-To balance battlecarriers, it is decided that any non-dedicated carrier vessel with a flight deck, gets a 67% Weapon point deduction, in exchange for the ability to field 10 aircraft of the VTOL or https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Spotter] type.
+To balance battlecarriers, it is decided that any non-dedicated carrier vessel with a flight deck, gets a 67% Weapon point deduction, in exchange for the ability to field 10 aircraft of the https://github.com/LampFucker/LSN-Server/wiki/VTOL-Aircraft[VTOL] or https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Spotter] type.
 
 What makes this stand out is that the weapon point deduction does not affect max weapon caliber, allowing a battlecarrier to retain the same main guns (albeit in fewer quantity) as its non-battlecarrier counterpart, often times far larger than the largest guns on dedicated carriers.
 
