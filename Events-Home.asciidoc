@@ -2,7 +2,7 @@ Welcome to our LSN event homepage! Here you will have resources for rules and li
 
 == Event Rules ==
 
-Check out LINK A for our naval event LINK[rules]!
+Check out LINK A for our naval event https://docs.google.com/document/d/19T8u_CZGoM862xGxv9IETDgj6b-sjqmnOk3U6zTHSxw/edit[rules]!
 
 == Event Classes ==
 
