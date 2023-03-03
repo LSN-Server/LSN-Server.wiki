@@ -10,7 +10,7 @@ All aircraft get two free flare/countermeasure launchers as well as no limit on 
 
 For aircraft, they can be divided into two different types:
 
-* LINK[Fighters]
+* https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
 * LINK[Bombers]
 
 === Misc. Aircraft ===
