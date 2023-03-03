@@ -9,6 +9,7 @@ All Classes of this category can spawn:
 * 2x [LINK]Scout Boats
 * 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
 * Aircraft (type and quantity will be discussed on a class-by-class basis)
+
 == Classes ==
 
 Carrier classes include:
