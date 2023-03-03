@@ -1,6 +1,6 @@
 == Cargo Plane (CP) ==
 
-**ATTENTION: This Class is an optional substitute for a LINK[Fighter] or LINK[Bomber] Spawn**
+**ATTENTION: This Class is an optional substitute for any LINK[Fighter], LINK[VTOL], or LINK[Bomber] Aircraft**
 
 Cargo Planes are aircraft specially designed to transport suppiles, vehicles, and players across a combat zone.
 
