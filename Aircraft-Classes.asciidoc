@@ -6,14 +6,14 @@ Here, we will discuss them and give brief descriptions for each class.
 
 All aircraft get two free flare/countermeasure launchers as well as no limit on RWR sensors. Additionally, make sure to check the https://docs.google.com/spreadsheets/d/1DOFGylweT3Y92_9r9xegy294vO-UrnEeBix9194XH3Y/view#gid=434466182[Weapon sheet] for other limitations like TtW ratios and such. All aircraft may only have thrust in the forward direction unless specified
 
-=== Types ===
+== Types ==
 
 For aircraft, they can be divided into two different types:
 
 * https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
 * LINK[Bombers]
 
-=== Misc. Aircraft ===
+== Misc. Aircraft ==
 
 For aircraft that do not fit either category:
 
