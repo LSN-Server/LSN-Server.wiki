@@ -8,6 +8,7 @@
 **** https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
 **** https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers]
 *** https://github.com/LampFucker/LSN-Server/wiki/Aircraft-Classes[Aircraft Classes]
+**** https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
 //*** LINK[Tank Classes]
 *** https://docs.google.com/spreadsheets/d/1DOFGylweT3Y92_9r9xegy294vO-UrnEeBix9194XH3Y/view#gid=434466182[Weapons]
 ** https://github.com/LampFucker/LSN-Server/wiki/Lore[Lore Home]
