@@ -5,7 +5,7 @@ Cruisers are the main form of combat power in LSN naval events. This is due to t
 All Classes of this category can spawn:
 
 * 2x Helicopters
-* 2x Scout Aircraft
+* 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
 * 2x [LINK]Scout Boats
 * 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
 
