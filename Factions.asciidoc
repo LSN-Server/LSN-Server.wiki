@@ -5,7 +5,7 @@
 * LINK[McDonald's® Megacorp™]
 * LINK[Burger King]
 * LINK[Broban Science Industries]
-//* LINK[McOlive Garden™]
+//* LINK[McOliveGarden™]
 //* LINK[EggTech™]
 //* LINK[Arby's Corporation]
 //* LINK[Wendy's]
