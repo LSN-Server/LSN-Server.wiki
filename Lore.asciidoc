@@ -6,7 +6,7 @@ To help condense years of lore down for users: we recommend using the current ca
 
 * https://github.com/LampFucker/LSN-Server/wiki/Factions[Factions]
 * LINK[Events]
-* LINK[Ideologies]
+* https://github.com/LampFucker/LSN-Server/wiki/Ideologies[Ideologies]
 
 //* LINK[McDonalds®]
 //* LINK[Server Origins]
