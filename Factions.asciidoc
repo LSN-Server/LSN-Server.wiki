@@ -1,1 +1,15 @@
 == Factions ==
+
+=== List of Factions ===
+
+* LINK[McDonald's® Megacorp™]
+* LINK[Burger King]
+* LINK[Broban Science Industries]
+//* LINK[McOlive Garden™]
+//* LINK[EggTech™]
+//* LINK[Arby's Corporation]
+//* LINK[Wendy's]
+//* LINK[Interplanetary Raiders (IPR)]
+//* LINK[Dismemberment Porn Gang (DPG)]
+//* LINK[North Atlantic Treaty Obliterator (NATO)]
+//* LINK[Tardigrade Trading Conglomerate (TTC)]
