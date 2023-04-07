@@ -22,3 +22,7 @@ All Burger Chaos states are subject to the whims of the Burger King. Some may ha
 Instead, these states (or provinces in the case of Burger King proper) are given a monetary stipend from the Burger King and his four feudal lords. These stipends are based around how effective the state/province is at providing for the other feudal realms under the control of Burger Chaos.
 
 While seemingly an effective system, this ends up resulting in the common occurrence of corruption among lords, leading to a low quality of life for citizens.
+
+=== See Also ===
+
+* https://github.com/LampFucker/LSN-Server/wiki/Ideologies[Ideologies]
