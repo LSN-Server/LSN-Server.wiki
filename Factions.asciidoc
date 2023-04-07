@@ -18,4 +18,4 @@
 
 === List of Dead Factions ===
 
-* LINK[Cordelian Star Empire]
+* https://github.com/LampFucker/LSN-Server/wiki/Cordelian-Star-Empire[Cordelian Star Empire]
