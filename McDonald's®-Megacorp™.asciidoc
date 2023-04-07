@@ -4,3 +4,12 @@ The McDonald's® Megacorp™ is a faction that follows the ideas of https://gith
 
 image::https://user-images.githubusercontent.com/118129493/230513981-f5b33ca1-dc19-485c-9fd5-239fca6479e2.png[Pictured: McDonald's® Architecture]
 Pictured: McDonald's® Architecture
+
+=== Government ===
+
+As a McLiberalist Society, McDonald's® values free-market capitalism and interventionism as it helps the Megacorp™ expand its reach across the galaxy. 
+
+Particularly, the McDonald's® Megacorp™ is ruled by an elected council that is headed by the McGod™. This council operates in a way similar to Nordic-style social democracy. However, it has the distinction of being a Technocratic state as well, and thus legally requires intelligence in those elected to the council.
+
+Additionally, in its quest to expand, McDonald's® has acquired a variety of allies and vassals, as shown https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2-Aligned-States[HERE]
+=== Society ===
