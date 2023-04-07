@@ -1,6 +1,6 @@
 == Factions ==
 
-=== List of Factions ===
+=== List of Current Factions ===
 
 * https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™]
 * https://github.com/LampFucker/LSN-Server/wiki/Burger-King[Burger King]
@@ -14,3 +14,8 @@
 * LINK[North Atlantic Treaty Obliterator (NATO)]
 * LINK[Tardigrade Trading Conglomerate (TTC)]
 * LINK[Deep Rock Galactic (DRG)]
+//* LINK[The Combine (CMB)]
+
+=== List of Dead Factions ===
+
+* LINK[Cordelian Star Empire]
