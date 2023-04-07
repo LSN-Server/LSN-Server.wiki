@@ -19,3 +19,12 @@ Additionally, the kingdom is closed off to free markets. Consequently, those hid
 Like all feudal states, the average citizen is poor and uncared for. Citizens often lack basic needs in the modern world like medical help, education, or amenities. Citizens also are completely at the mercy of plagues, famine, mass hysteria, and many other things not common in the modern world. Citizens often are uneducated and often illiterate, with most of the Burger Kingdom's murky history being passed through folklore.
 
 The countryside of the Burger Kingdom is dotted with small villages and cottages often inhabited by poor farmers and tradesmen. Inside the kingdom, most construction projects are based around castles, fortresses, and government infrastructure.
+
+=== Notable Constructions ===
+
+* Crusader Mk. I Tank - A cheap, disposable infantry-support tank used by Burger Kingdom forces throughout history.
+* Regent-class Battlecruiser - An old, diminutive ship by modern standards, these were built en masse and make up the bulk of the Royal Burger Navy
+
+=== See Also ===
+
+* https://github.com/LampFucker/LSN-Server/wiki/Factions[Factions]
