@@ -1,10 +1,16 @@
 == Cordelian Star Empire ==
 
-The Cordelian Star Empire (2547-2977) is a humanoid precursor faction in galactic history to the https://github.com/LampFucker/LSN-Server/wiki/McDonald%E2%80%99s%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™]. Due to being destroyed in https://github.com/LampFucker/LSN-Server/wiki/The-Great-Cordelian-War[The Great Cordelian War], much of their knowledge has been lost.
+The Cordelian Star Empire (254X-2977) is a humanoid precursor faction in galactic history to the https://github.com/LampFucker/LSN-Server/wiki/McDonald%E2%80%99s%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™]. Due to being destroyed in https://github.com/LampFucker/LSN-Server/wiki/The-Great-Cordelian-War[The Great Cordelian War], much of their knowledge has been lost.
 
 (None Pictured)
 
+=== What is Known ===
 
+The Cordelians were likely an autocratic dictatorship, being governed from their homeworld of Cordelia Prime.
+
+By the mid-2540s the Cordelians had conquered the majority of the known galaxy, controlling around 2/3 of it. During this period of expansion, the various human planetary governments of the Sol System were absorbed into the empire, allowing them to spread further with the empire.
+
+Following the Great Cordelian War, this spread of humanity allowed many modern human factions to rise.
 
 === See Also ===
 
