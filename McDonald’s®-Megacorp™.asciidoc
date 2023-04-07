@@ -37,3 +37,7 @@ McDonald's® Megacorp™ history has seen many weapon types come and go. As a re
 * McSubjugator™ (Mk. I-III) - A towering weapon of war used for subjugating entire regions. It walks on four 200ft tall legs.
 * McCapitalShip™ - One of the largest mass-produced warships of the Megacorp™.
 
+=== See Also ===
+
+* https://github.com/LampFucker/LSN-Server/wiki/Factions[Factions]
+
