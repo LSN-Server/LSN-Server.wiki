@@ -13,7 +13,7 @@ Particularly, the McDonald's® Megacorp™ is ruled by an elected council that i
 
 Those elected to the council server a four-year term, representing their administrative region. Each council member gets one vote, and as of late, there are 11 regions. The McGod™ oversees this council, and has the sole discretion of overriding any decision made by the council.
 
-Additionally, in its quest to expand, McDonald's® has acquired a variety of allies and vassals, as shown https://github.com/LampFucker/LSN-Server/wiki/McDonald's-Megacorp-Aligned-States[HERE]. These allies and vassals as such have adopted McLiberal policies.
+Additionally, in its quest to expand, McDonald's® has acquired a variety of allies and vassals, as shown https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2-Aligned-States[HERE]. These allies and vassals as such have adopted McLiberal policies.
 
 === Society ===
 
