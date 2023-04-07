@@ -2,5 +2,5 @@
 
 === List of Ideologies ===
 
-* LINK[Burger Chaos]
+* https://github.com/LampFucker/LSN-Server/wiki/Burger-Chaos[Burger Chaos]
 * https://github.com/LampFucker/LSN-Server/wiki/McLiberalism%E2%84%A2[McLiberalism™]
