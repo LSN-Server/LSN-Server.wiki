@@ -13,5 +13,5 @@
 *** https://docs.google.com/spreadsheets/d/1DOFGylweT3Y92_9r9xegy294vO-UrnEeBix9194XH3Y/view#gid=434466182[Weapons]
 ** https://github.com/LampFucker/LSN-Server/wiki/Lore[Lore Home]
 *** https://github.com/LampFucker/LSN-Server/wiki/Factions[Factions]
-*** LINK[Events]
+//*** LINK[Events]
 *** https://github.com/LampFucker/LSN-Server/wiki/Ideologies[Ideologies]
