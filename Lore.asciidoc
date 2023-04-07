@@ -5,7 +5,7 @@ LSN is one of the Space Engineers servers of all time, and thus has plenty of lo
 To help condense years of lore down for users: we recommend using the current categories we broke our lore down into.
 
 * https://github.com/LampFucker/LSN-Server/wiki/Factions[Factions]
-* LINK[Events]
+* https://github.com/LampFucker/LSN-Server/wiki/Events-(Lore)[Events]
 * https://github.com/LampFucker/LSN-Server/wiki/Ideologies[Ideologies]
 
 //* LINK[McDonalds®]
