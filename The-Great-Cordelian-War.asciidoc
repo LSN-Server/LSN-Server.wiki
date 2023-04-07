@@ -15,3 +15,6 @@ However, after the great philosopher PDWλWE™ wrote his book _4189_ in the yea
 
 === Events ===
 
+=== See Also ===
+
+* https://github.com/LampFucker/LSN-Server/wiki/Events-(Lore)[Historical Events]
