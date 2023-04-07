@@ -1,6 +1,6 @@
 == McDonald's® Megacorp™ ==
 
-The McDonald's® Megacorp™ (sometimes called the McImperium™) is a faction that follows the ideas of https://github.com/LampFucker/LSN-Server/wiki/McLiberalism%E2%84%A2[McLiberalism™].
+The McDonald's® Megacorp™ (sometimes called the McImperium™) is a human faction that follows the ideas of https://github.com/LampFucker/LSN-Server/wiki/McLiberalism%E2%84%A2[McLiberalism™].
 
 Founded in 2972 following https://github.com/LampFucker/LSN-Server/wiki/The-Great-Cordelian-War[The Great Cordelian War], it is one of the largest societies in the galaxy ruling over a little more than half of the known galaxy. As such, it is one of the driving forces behind galactic geo-politics.
 
