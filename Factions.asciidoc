@@ -3,7 +3,7 @@
 === List of Factions ===
 
 * https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™]
-* LINK[Burger King]
+* https://github.com/LampFucker/LSN-Server/wiki/Burger-King[Burger King]
 * LINK[Broban Science Industries]
 * LINK[McOliveGarden™]
 * LINK[EggTech™]
