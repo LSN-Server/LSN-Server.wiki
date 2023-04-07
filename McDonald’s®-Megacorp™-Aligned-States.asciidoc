@@ -4,4 +4,6 @@ This is an exhaustive list of all vassal states and allies of the https://github
 
 === McDonald's® Megacorp™ Vassal States ===
 
+* https://github.com/LampFucker/LSN-Server/wiki/Broban-Science-Industries[Broban Science Industries] (BSI)
+
 //=== McDonald's® Megacorp™ Allies ===
