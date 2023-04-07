@@ -1,6 +1,6 @@
 == McDonald's® Megacorp™ Aligned States ==
 
-This is an exhaustive list of all vassal states and allies of the https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™].
+This is an exhaustive list of all vassal states and allies of the https://github.com/LampFucker/LSN-Server/wiki/McDonald's-Megacorp[McDonald's® Megacorp™].
 
 === McDonald's® Megacorp™ Vassal States ===
 
