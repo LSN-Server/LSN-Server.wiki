@@ -17,7 +17,7 @@ Pictured: Broban U-boat while submerged.
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
-* Exclusive Weapons: Longbows, VLS at 150pts, Vanilla Missile Turrets, Vanilla Rocket Launchers.
+* Exclusive Weapons: Guided Missile Weapons (Excluding: Astreus, Jericho, Poseidon, Hyperion)..
 * Exclusive Blocks: Stealth Drive (and 8x heat sinks included)
 
 == Usage ==
