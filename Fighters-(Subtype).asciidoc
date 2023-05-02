@@ -8,6 +8,6 @@ These classes also get a bonus of 20 additional points (on top of what is listed
 
 * LINK[Fighter (Class)] (F)
 * LINK[Stealth Fighter] (SF)
-* LINK[Primary Drone] (XQ)
+//* LINK[Primary Drone] (XQ)
 * https://github.com/LampFucker/LSN-Server/wiki/VTOL-Aircraft[VTOL] (V)
 * https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft] (S)
