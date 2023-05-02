@@ -2,8 +2,8 @@
 
 This category of ships is useful for assisting in battlefield repair on larger vessels
 
-image::https://user-images.githubusercontent.com/118129493/218187784-14b43a77-ea73-4556-b3f9-0dd0735511b6.jpg[Dumpy in open waters]
-Pictured: _Dumpy_ in open waters
+image::https://user-images.githubusercontent.com/118129493/218187784-14b43a77-ea73-4556-b3f9-0dd0735511b6.jpg[IPR - Dumpy in open waters]
+Pictured: IPR - Dumpy in open waters
 //(None Pictured)
 
 == Stats ==
