@@ -2,6 +2,8 @@
 
 Fighters are aircraft that specialize in engaging other aircraft and tracking enemy forces. Fighters tend to be the smallest and most maneuverable aircraft classes available.
 
+These classes also get a bonus of 20 additional points (on top of what is listed for them) reserved for gun/laser-based armament.
+
 == Classes ==
 
 * LINK[Fighter (Class)] (F)
