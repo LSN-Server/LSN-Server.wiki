@@ -9,7 +9,7 @@ Pictured: Fleet of SSS Arbalest Dreadnoughts
 
 * Abbreviation: BB
 * Block Count (Large Grid): 11000-13000
-* Max Speed: 45m/s
+//* Max Speed: 45m/s
 * Max Weapon Caliber: 500mm (20in)
 * Max Non-Forward Engines (Per Side): 20
 * Weapon Points: 3800pts
