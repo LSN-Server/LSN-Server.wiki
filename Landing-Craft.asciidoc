@@ -20,6 +20,7 @@ Pictured: UES - Frontline in transit
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
 * Exclusive Weapons: NONE
+* Vehicle Spawns: 5x consisting of: MBT, AA, SPG, or RA
 
 == Usage ==
 
