@@ -9,7 +9,7 @@ Pictured: TIN - Hephaestus with a XV-708 fly-by
 
 * Abbreviation: CHG
 * Block Count (Large Grid): 4000-9000
-* Max Speed: 50m/s
+//* Max Speed: 50m/s
 * Max Weapon Caliber: 203mm (8in)
 * Max Non-Forward Engines (Per Side): 12
 * Weapon Points: 2400pts
