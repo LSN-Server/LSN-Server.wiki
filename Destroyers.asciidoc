@@ -6,7 +6,7 @@ All Classes of this category can spawn:
 
 * 2x Helicopters
 * 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
-* 2x Scout Boats
+* 2x https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Boats]
 
 == Classes ==
 Destroyer Classes include:
