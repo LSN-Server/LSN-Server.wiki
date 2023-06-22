@@ -28,4 +28,3 @@ Scout Vessels are useful as a backup in case you lose all of your patrol boats. 
 == See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ships]
-* https://github.com/FlatulentMoth/LSN-Server/wiki/Submarine[Submarine]
