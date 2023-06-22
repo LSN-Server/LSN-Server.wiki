@@ -9,7 +9,7 @@ Pictured: Broban U-boat while submerged.
 
 * Abbreviation: SS
 * Block Count (Large Grid): 500-5000
-* Max Speed (surfaced): 55m/s
+//* Max Speed (Surface): 55m/s
 * Max Speed (Submerged): 40m/s
 * Max Weapon Caliber: 203mm (8in)
 * Max Non-Forward Engines (Per Side): 6
