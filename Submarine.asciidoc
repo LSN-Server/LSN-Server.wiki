@@ -17,7 +17,7 @@ Pictured: Broban U-boat while submerged.
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
-* Exclusive Weapons: Guided Missile Weapons (Excluding: Astreus, Jericho, Poseidon, Hyperion)..
+* Exclusive Weapons: Longbow, Durendal, Almace
 * Exclusive Blocks: Stealth Drive (and 8x heat sinks included)
 * Weapon Discounts: VLS (50%), Harpoon (50%)
 
