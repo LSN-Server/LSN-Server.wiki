@@ -17,7 +17,7 @@ Support classes include:
 * https://github.com/LampFucker/LSN-Server/wiki/Cargo-Ship[Cargo Ship] (CS)
 * https://github.com/LampFucker/LSN-Server/wiki/Repair-Ship[Repair Ship] (RS)
 * LINK[Patrol Boat] (PT)
-* LINK[Scout Vessel] (SV)
+* https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Vessel] (SV)
 * https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercraft] (HC)
 * https://github.com/FlatulentMoth/LSN-Server/wiki/Dwarf-Submarine[Dwarf Submarine] (DS)
 
