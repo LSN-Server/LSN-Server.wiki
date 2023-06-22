@@ -12,7 +12,7 @@ Pictured: UES - Frontline in transit
 
 * Abbreviation: LC
 * Block Count (Large Grid): 0-5000
-* Max Speed: 70m/s
+//* Max Speed: 70m/s
 * Max Weapon Caliber: 100mm (4in)
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 200pts
