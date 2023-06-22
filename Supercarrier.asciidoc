@@ -11,7 +11,7 @@ Pictured: TIN - Zweihänder in open waters.
 
 * Abbreviation: CVN
 * Block Count (Large Grid): 20000-40000
-* Max Speed: 55m/s
+//* Max Speed: 55m/s
 * Max Weapon Caliber: 203mm (8in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 2500pts
