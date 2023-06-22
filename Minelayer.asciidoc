@@ -10,7 +10,7 @@ These ships are small vessels that specialize in denying access to areas through
 
 * Abbreviation: ML
 * Block Count (Large Grid): 0-1500
-* Max Speed: 70m/s
+//* Max Speed: 70m/s
 * Max Weapon Caliber: 150mm (6in)
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 400pts
