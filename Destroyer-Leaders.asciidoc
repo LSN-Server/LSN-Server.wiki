@@ -9,7 +9,7 @@ Pictured: TIN - Vinca in dock at the Naval Nexus
 
 * Abbreviation: DL
 * Block Count (Large Grid): 3000-4000
-* Max Speed: 60m/s
+//* Max Speed: 60m/s
 * Max Weapon Caliber: 203mm (8in)
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1600pts
