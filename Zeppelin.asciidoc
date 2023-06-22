@@ -9,7 +9,7 @@ Zeppelins are a unique class, for they are the only Large-Grid class that has th
 == Stats ==
 
 * Block Count (Large Grid): 1000-6000
-* Max Speed: 70m/s
+//* Max Speed: 70m/s
 * Max Weapon Caliber: 203mm (8in)
 * Max Engines (Per Side): 4 (Atmospheric Only)
 * Max Upward Engines : 20 (Atmospheric Only)
