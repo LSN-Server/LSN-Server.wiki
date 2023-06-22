@@ -12,7 +12,7 @@ Hovercraft carriers are a lighter, faster alternative to a landing craft
 
 * Abbreviation: HCC
 * Block Count (Large Grid): 0-2000
-* Max Speed: 100m/s
+//* Max Speed: 100m/s
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 0pts
 * Projector Allowed: FALSE
