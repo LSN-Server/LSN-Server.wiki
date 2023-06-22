@@ -19,6 +19,7 @@ Pictured: Broban U-boat while submerged.
 * Can be Unmanned: TRUE
 * Exclusive Weapons: Guided Missile Weapons (Excluding: Astreus, Jericho, Poseidon, Hyperion)..
 * Exclusive Blocks: Stealth Drive (and 8x heat sinks included)
+* Weapon Discounts: VLS (50%), Harpoon (50%)
 
 == Usage ==
 
