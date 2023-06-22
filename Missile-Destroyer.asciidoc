@@ -16,7 +16,7 @@ Pictured: IPR - Steamer in open waters.
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
-* Exclusive Weapons: Guided Missile Weapons (Excluding: Astreus, Jericho, Poseidon, Hyperion), Vanilla Rockets (All Types).
+* Exclusive Weapons: Longbow, Durendal, Almace, Vanilla Rockets (All Types).
 * Weapon Discounts: VLS (50%), Harpoon (50%)
 
 == Usage ==
