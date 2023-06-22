@@ -1,5 +1,7 @@
 == Hovercraft (HC) ==
 
+**ATTENTION: This Class is an optional substitute a LINK[Patrol Boat] Spawn**
+
 Hovercrafts are light, fast alternatives to patrol boats that are great for harassing enemies. They can be spawned from any ship https://github.com/LampFucker/LSN-Server/wiki/Light-Cruiser[Light Cruiser] or larger.
 
 image::https://user-images.githubusercontent.com/118129493/218171364-99596f2a-49c6-4033-80a8-144f58bd4659.jpg[IPR - Goose]
