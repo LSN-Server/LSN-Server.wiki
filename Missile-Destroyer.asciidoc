@@ -17,6 +17,7 @@ Pictured: IPR - Steamer in open waters.
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
 * Exclusive Weapons: Guided Missile Weapons (Excluding: Astreus, Jericho, Poseidon, Hyperion), Vanilla Rockets (All Types).
+* Weapon Discounts: VLS (50%), Harpoon (50%)
 
 == Usage ==
 
