@@ -11,6 +11,8 @@ Pictured: TIN DS-1 Submarine.
 
 * Abbreviation: DS
 * Block Count (Small Grid): 0-3000
+* Max Surface Speed: 80m/s
+* Max Submerged Speed: 60m/s
 //* Max Weapon Caliber: XXXmm (XXin)
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 150pts
