@@ -1,5 +1,7 @@
 == Scout Vessel (SV) ==
 
+**ATTENTION: This Class is an optional substitute a LINK[Patrol Boat] Spawn**
+
 Scout Vessels are smaller, faster alternatives to LINK[Patrol Boats]. They trade off the hit-and-run capabilities of PT boats for speed, allowing them to scout and shadow enemy formations.
 
 //image::https://github.com/FlatulentMoth/LSN-Server/assets/118129493/422b8add-ee31-492f-bef5-a4e251a93d12[TIN DS-1 Submarine]
