@@ -9,7 +9,7 @@ Pictured: _Arcum II_ in open waters.
 
 * Abbreviation: BC
 * Block Count (Large Grid): 9000-13000
-* Max Speed: 50m/s
+//* Max Speed: 50m/s
 * Max Weapon Caliber: 400mm (16in)
 * Max Non-Forward Engines (Per Side): 20
 * Weapon Points: 3400pts
