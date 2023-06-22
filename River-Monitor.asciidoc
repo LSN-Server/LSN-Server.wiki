@@ -12,7 +12,7 @@ Pictured: IPR-operated River Monitor in the Mississippi River.
 
 * Abbreviation: RM
 * Block Count (Large Grid): 1000-2500
-* Max Speed: 20m/s
+//* Max Speed: 20m/s
 * Max Weapon Caliber: NONE
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1000pts
