@@ -16,7 +16,7 @@ Pictured: All known GEVs on Naval Nexus Runway (as of 1/26/23)
 * Projector Allowed: TRUE
 * Can Capture Zones: FALSE
 * Can be Unmanned: FALSE
-* Exclusive Weapons: Conventional Bombs, Air-to-Ground Missiles
+* Exclusive Weapons: AGM-123, LM-301 Jericho
 * Exclusive Blocks: Hover Engines
 
 == Usage ==
