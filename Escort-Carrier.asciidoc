@@ -12,7 +12,7 @@ Pictured: _Taxon_ in open waters
 
 * Abbreviation: CVE
 * Block Count (Large Grid): 0-9000
-* Max Speed: 65m/s
+//* Max Speed: 65m/s
 * Max Weapon Caliber: 152mm (6in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 900pts
