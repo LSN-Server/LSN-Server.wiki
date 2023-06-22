@@ -9,7 +9,7 @@ Pictured: IPR - Conqueror outside the Naval Nexus
 
 * Abbreviation: FS
 * Block Count (Large Grid): 13000-15000
-* Max Speed: 40m/s
+//* Max Speed: 40m/s
 * Max Weapon Caliber: 500mm (20in)
 * Max Non-Forward Engines (Per Side): 20
 * Weapon Points: 4000pts
