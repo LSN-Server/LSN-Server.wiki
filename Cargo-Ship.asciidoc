@@ -10,7 +10,7 @@ Pictured: _Meat Packer_ in open Waters
 
 * Abbreviation: CS
 * Block Count (Large Grid): 0-20000
-* Max Speed: 30m/s
+//* Max Speed: 30m/s
 * Max Weapon Caliber: 100mm (4in)
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 200pts
