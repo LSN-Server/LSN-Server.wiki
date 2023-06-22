@@ -9,4 +9,4 @@ For simplicity, we have divided all classes into 5 categories: Support Ships, De
 * https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
 * https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers]
 
-**NOTICE**: Large Grid Ships in Events have a server-side speed limiter for *most* classes. This means some classes will not be able to reach their slated Max Speed. Additionally, some classes may overspeed by a few m/s. We recommend using this limit as a guideline in most cases (it only is a hard rule if a ship of your class's size can go over 5m/s faster than the limit).
+**NOTICE**: Not All ships travel the same speed! Events have a custom version of relative speed that scales speed against block count, meaning smaller ships go faster. Outside of a few specific exceptions, the formula for ship speed as compared to size is both controlled by the server and predicatble.
