@@ -11,7 +11,7 @@ Pictured: _Maelstrom_ in open waters.
 
 * Abbreviation: TC
 * Block Count (Large Grid): 15000-25000
-* Max Speed: 30m/s
+//* Max Speed: 30m/s
 * Max Weapon Caliber: 500mm (20in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 8000pts
