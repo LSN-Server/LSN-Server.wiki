@@ -9,7 +9,7 @@ Pictured: IPR - Steamer in open waters.
 
 * Abbreviation: DDG
 * Block Count (Large Grid): 2000-4000
-* Max Speed: 60m/s
+//* Max Speed: 60m/s
 * Max Weapon Caliber: 150mm (6in)
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1000pts
