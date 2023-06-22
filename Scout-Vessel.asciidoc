@@ -1,0 +1,31 @@
+== Scout Vessel (SV) ==
+
+Scout Vessels are smaller, faster alternatives to LINK[Patrol Boats]. They trade off the hit-and-run capabilities of PT boats for speed, allowing them to scout and shadow enemy formations.
+
+//image::https://github.com/FlatulentMoth/LSN-Server/assets/118129493/422b8add-ee31-492f-bef5-a4e251a93d12[TIN DS-1 Submarine]
+//Pictured: TIN DS-1 Submarine.
+[None Pictured]
+
+== Stats ==
+
+* Abbreviation: SV
+* Block Count (Small Grid): 0-1500
+* Max Speed: 150m/s
+//* Max Submerged Speed: 60m/s
+//* Max Weapon Caliber: XXXmm (XXin)
+* Max Non-Forward Engines (Per Side): 2
+* Weapon Points: 80pts
+* Projector Allowed: FALSE
+* Can Capture Zones: FALSE
+* Can be Unmanned: FALSE
+//* Exclusive Weapons: MLRS, AGM-123, custom torpedoes, Cyclops Torpedo, LM-301 Jericho, LM-104 Hauteclere, LM-110 Froberge 
+//* Exclusive Blocks: Stealth Drive, 2x Heat Sink
+
+== Usage ==
+
+Scout Vessels are useful as a backup in case you lose all of your patrol boats. Outside of shadowing formations, it should not be used in direct combat.
+
+== See Also ==
+
+* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ships]
+* https://github.com/FlatulentMoth/LSN-Server/wiki/Submarine[Submarine]
