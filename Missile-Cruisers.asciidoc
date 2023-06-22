@@ -16,7 +16,8 @@ Pictured: TIN - Hephaestus with a XV-708 fly-by
 * Projector Allowed: TRUE
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
-* Exclusive Weapons: Guided Missile Weapons (All Types).
+* Exclusive Weapons: Guided Missile Weapons (All Types)
+* Weapon Discounts: VLS (50%), Harpoon (50%)
 
 == Usage ==
 
