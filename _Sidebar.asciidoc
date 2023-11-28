@@ -10,7 +10,7 @@
 *** https://github.com/LampFucker/LSN-Server/wiki/Aircraft-Classes[Aircraft Classes]
 **** https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
 //*** LINK[Tank Classes]
-*** https://docs.google.com/spreadsheets/d/1DOFGylweT3Y92_9r9xegy294vO-UrnEeBix9194XH3Y/view#gid=434466182[Weapons]
+*** https://docs.google.com/spreadsheets/d/1wPQ_KFz_s4Ts0QFo1M5EDu28QruHRVopLwVYsdcp_58/edit#gid=1291724569[Class/Weapon Sheet]
 ** https://github.com/LampFucker/LSN-Server/wiki/Lore[Lore Home]
 *** https://github.com/LampFucker/LSN-Server/wiki/Factions[Factions]
 *** https://github.com/LampFucker/LSN-Server/wiki/Events-(Lore)[Historical Events]
