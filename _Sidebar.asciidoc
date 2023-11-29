@@ -1,6 +1,6 @@
 * https://github.com/LampFucker/LSN-Server/wiki[Home]
 ** https://github.com/LampFucker/LSN-Server/wiki/Events-Home[Events Home]
-*** https://docs.google.com/document/d/19T8u_CZGoM862xGxv9IETDgj6b-sjqmnOk3U6zTHSxw[Event Rules]
+*** https://docs.google.com/document/d/1R50BH4nwuZQRbBSccF7oS0ZmfpeKfyOLejvoMl09K-k/edit[Event Rules]
 *** https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes]
 **** https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ships]
 **** https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
