@@ -2,9 +2,9 @@ Welcome to our LSN event homepage! Here you will have resources for rules and li
 
 == Event Rules ==
 
-Check out https://docs.google.com/document/d/19T8u_CZGoM862xGxv9IETDgj6b-sjqmnOk3U6zTHSxw[here] for our event rules!
+Check out https://docs.google.com/document/d/1R50BH4nwuZQRbBSccF7oS0ZmfpeKfyOLejvoMl09K-k/edit[here] for our event rules!
 
-Additionally check out our https://docs.google.com/spreadsheets/d/1DOFGylweT3Y92_9r9xegy294vO-UrnEeBix9194XH3Y/view#gid=434466182[Weapon point sheet]!
+Additionally check out our https://docs.google.com/spreadsheets/d/1wPQ_KFz_s4Ts0QFo1M5EDu28QruHRVopLwVYsdcp_58/edit#gid=1291724569[Weapon/Class sheet]!
 
 == Event Classes ==
 
