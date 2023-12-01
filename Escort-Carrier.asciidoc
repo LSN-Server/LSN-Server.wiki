@@ -14,7 +14,7 @@ Pictured: _Taxon_ in open waters
 * Block Count (Large Grid): 0-9000
 //* Max Speed: 65m/s
 * Max Weapon Caliber: 152mm (6in)
-//* Max Non-Forward Engines (Per Side): XX
+* Max Non-Forward Engines (Per Side): 20
 * Weapon Points: 900pts
 //* Projector Allowed: TRUE
 //* Can Capture Zones: TRUE
