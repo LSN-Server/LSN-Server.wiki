@@ -15,7 +15,7 @@ Pictured: IPR - Dumpy in open waters
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 200pts
 //* Projector Allowed: FALSE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 * Exclusive Blocks: 1x Welder (Any Type)
 
