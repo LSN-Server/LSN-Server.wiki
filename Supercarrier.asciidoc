@@ -2,7 +2,7 @@
 
 Supercarriers represent the largest carrier striking force that a team can amass. Due to their extreme power and rarity, they make a major strategic target for an enemy team.
 
-Additionally, supercarriers get the largest defensive armaments and the notoriety of being able to use https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[ground attack] aircraft.
+Additionally, supercarriers get the largest defensive armaments and the notoriety of being able to use https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[ground attack] aircraft and large land-based aircraft.
 
 image::https://user-images.githubusercontent.com/118129493/212196205-529989d0-0204-4aa8-a19a-da27d19b94c1.png[TIN - Zewihänder in open waters]
 Pictured: TIN - Zweihänder in open waters.
