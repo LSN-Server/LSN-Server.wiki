@@ -19,7 +19,7 @@ Pictured: IPR - Odious in coastal waters
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
-* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters] (x21), Bombers (x4)
+* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x21), Bombers (Class) (x4)
 
 == Usage ==
 
