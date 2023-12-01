@@ -14,7 +14,7 @@ Pictured: IPR - Romulus in open waters
 * Max Non-Forward Engines (Per Side): 12
 * Weapon Points: 2800pts
 //* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
 
