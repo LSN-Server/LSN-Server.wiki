@@ -11,12 +11,12 @@ Pictured: IPR - Dumpy in open waters
 * Abbreviation: RS
 * Block Count (Large Grid): 0-5000
 //* Max Speed: 60m/s
-* Max Weapon Caliber: 100mm (4in)
+* Max Weapon Caliber: 104mm (4in)
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 200pts
-* Projector Allowed: FALSE
+//* Projector Allowed: FALSE
 * Can Capture Zones: TRUE
-* Can be Unmanned: FALSE
+//* Can be Unmanned: FALSE
 * Exclusive Blocks: 1x Welder (Any Type)
 
 == Usage ==
