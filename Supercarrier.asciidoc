@@ -13,7 +13,7 @@ Pictured: TIN - Zweihänder in open waters.
 * Block Count (Large Grid): 20000-40000
 //* Max Speed: 55m/s
 * Max Weapon Caliber: 203mm (8in)
-//* Max Non-Forward Engines (Per Side): XX
+* Max Non-Forward Engines (Per Side): 20
 * Weapon Points: 2500pts
 //* Projector Allowed: TRUE
 //* Can Capture Zones: TRUE
