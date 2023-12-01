@@ -17,5 +17,4 @@ For aircraft, they can be divided into two different types:
 
 For aircraft that do not fit either category:
 
-* https://github.com/LampFucker/LSN-Server/wiki/Cargo-Plane[Cargo Plane] (CP)
 * https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[Attack Aircraft] (A) [Will Be Moved to Bombers Group]
