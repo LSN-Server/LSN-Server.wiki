@@ -17,7 +17,7 @@ Pictured: IPR-operated River Monitor in the Mississippi River.
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1000pts
 //* Projector Allowed: FALSE
-* Can Capture Zones: FALSE
+//* Can Capture Zones: FALSE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
 
