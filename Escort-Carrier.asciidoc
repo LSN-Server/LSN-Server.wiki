@@ -16,10 +16,10 @@ Pictured: _Taxon_ in open waters
 * Max Weapon Caliber: 152mm (6in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 900pts
-* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
-* Can be Unmanned: TRUE
-* Exclusive Weapons: NONE
+//* Projector Allowed: TRUE
+//* Can Capture Zones: TRUE
+//* Can be Unmanned: TRUE
+//* Exclusive Weapons: NONE
 * Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x13), Bombers (Class) (x2)
 
 == Usage ==
