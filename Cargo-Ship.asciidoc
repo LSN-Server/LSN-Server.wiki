@@ -15,7 +15,7 @@ Pictured: _Meat Packer_ in open Waters
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 200pts
 //* Projector Allowed: FALSE
-* Can Capture Zones: FALSE
+//* Can Capture Zones: FALSE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
 
