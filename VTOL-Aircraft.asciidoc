@@ -12,7 +12,7 @@ Pictured: AF-12 Hovering over Naval Nexus.
 //* Max Speed: XXm/s
 //* Max Weapon Caliber: XXXmm (XXin)
 //* Max Non-Forward Engines (Per Side): XX
-* Weapon Points: 80pts
+* Weapon Points: 80pts (+20 reserved for MGs)
 //* Projector Allowed: BOOL
 //* Can Capture Zones: BOOL
 * Can be Unmanned: FALSE
