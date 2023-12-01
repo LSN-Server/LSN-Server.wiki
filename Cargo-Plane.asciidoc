@@ -1,7 +1,5 @@
 == Cargo Plane (CP) ==
 
-**ATTENTION: This Class is an optional substitute for any LINK[Fighter], https://github.com/LampFucker/LSN-Server/wiki/VTOL-Aircraft[VTOL], or LINK[Bomber] Aircraft**
-
 Cargo Planes are aircraft specially designed to transport suppiles, vehicles, and players across a combat zone.
 
 //image::https://user-images.githubusercontent.com/118129493/222835843-cf4b07db-4754-42fa-915c-4606923213d8.jpg[AF-14s parked at the naval nexus]
