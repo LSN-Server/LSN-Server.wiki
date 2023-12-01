@@ -15,10 +15,10 @@ Pictured: IPR - Odious in coastal waters
 * Max Weapon Caliber: 203mm (8in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 1800pts
-* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
-* Can be Unmanned: TRUE
-* Exclusive Weapons: NONE
+//* Projector Allowed: TRUE
+//* Can Capture Zones: TRUE
+//* Can be Unmanned: TRUE
+//* Exclusive Weapons: NONE
 * Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x21), Bombers (Class) (x4)
 
 == Usage ==
