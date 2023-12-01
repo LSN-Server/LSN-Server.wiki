@@ -2,13 +2,13 @@
 
 Cruisers are the main form of combat power in LSN naval events. This is due to their Balance between firepower, speed, survivability, and expendability. Additionally, they make excellent https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyer]-hunters and can in some cases help support https://github.com/LampFucker/LSN-Server/wiki/Capitals[capitals].
 
-All Classes of this category can spawn:
-
-* 2x Helicopters
-* 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
-* 2x https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Boats]
-* 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
-
+//All Classes of this category can spawn:
+//
+//* 2x Helicopters
+//* 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
+//* 2x https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Boats]
+//* 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
+//
 == Classes ==
 
 Cruiser classes include:
