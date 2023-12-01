@@ -14,7 +14,7 @@ Pictured: ES - Sidonius outside the Naval Nexus
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1200pts
 //* Projector Allowed: FALSE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: TRUE
 //* Exclusive Weapons: Custom Torpedoes
 
