@@ -14,13 +14,13 @@ Pictured: TIN - Athens off the coast of Florida.
 * Abbreviation: FFG
 * Block Count (Large Grid): 4000-5000
 //* Max Speed: 60m/s
-* Max Weapon Caliber: 300mm (12in)
+* Max Weapon Caliber: 305mm (12in)
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1200pts
-* Projector Allowed: FALSE
+//* Projector Allowed: FALSE
 * Can Capture Zones: TRUE
-* Can be Unmanned: FALSE
-* Exclusive Weapons: Custom Torpedoes
+//* Can be Unmanned: FALSE
+//* Exclusive Weapons: Custom Torpedoes
 
 == Usage ==
 
