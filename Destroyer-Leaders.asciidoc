@@ -13,10 +13,10 @@ Pictured: TIN - Vinca in dock at the Naval Nexus
 * Max Weapon Caliber: 203mm (8in)
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1600pts
-* Projector Allowed: FALSE
+//* Projector Allowed: FALSE
 * Can Capture Zones: TRUE
-* Can be Unmanned: TRUE
-* Exclusive Weapons: Custom Torpedoes
+//* Can be Unmanned: TRUE
+//* Exclusive Weapons: Custom Torpedoes
 
 == Usage ==
 
