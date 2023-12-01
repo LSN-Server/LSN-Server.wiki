@@ -14,7 +14,7 @@ Pictured: Fleet of SSS Arbalest Dreadnoughts
 * Max Non-Forward Engines (Per Side): 20
 * Weapon Points: 3800pts
 //* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
 
