@@ -19,7 +19,7 @@ Pictured: TIN - Zweihänder in open waters.
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
-* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters] (x24), Bombers/https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[Attack Aircraft]/Strategic Bombers/Gunships (x6)
+* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x24), Bombers (Subtype) (x6)
 
 == Usage ==
 
