@@ -12,14 +12,14 @@ Support classes include:
 
 * LINK[Frigate (Missile)] (FR)
 * https://github.com/LampFucker/LSN-Server/wiki/Corvette[Corvette] (CO)
-* https://github.com/LampFucker/LSN-Server/wiki/Minelayer[Minelayer] (ML)
+//* https://github.com/LampFucker/LSN-Server/wiki/Minelayer[Minelayer] (ML)
 * https://github.com/LampFucker/LSN-Server/wiki/Landing-Craft[Landing Craft] (LC)
 * https://github.com/LampFucker/LSN-Server/wiki/Cargo-Ship[Cargo Ship] (CS)
 * https://github.com/LampFucker/LSN-Server/wiki/Repair-Ship[Repair Ship] (RS)
-* LINK[Patrol Boat] (PT)
-* https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Vessel] (SV)
-* https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercraft] (HC)
-* https://github.com/FlatulentMoth/LSN-Server/wiki/Dwarf-Submarine[Dwarf Submarine] (DS)
+//* LINK[Patrol Boat] (PT)
+//* https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Vessel] (SV)
+//* https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercraft] (HC)
+//* https://github.com/FlatulentMoth/LSN-Server/wiki/Dwarf-Submarine[Dwarf Submarine] (DS)
 
 == See Also ==
 
