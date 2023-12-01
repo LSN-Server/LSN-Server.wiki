@@ -18,7 +18,7 @@ Pictured: TIN - Athens off the coast of Florida.
 * Max Non-Forward Engines (Per Side): 6
 * Weapon Points: 1200pts
 //* Projector Allowed: FALSE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: Custom Torpedoes
 
