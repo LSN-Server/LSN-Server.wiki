@@ -14,7 +14,7 @@ Pictured: _Arcum II_ in open waters.
 * Max Non-Forward Engines (Per Side): 20
 * Weapon Points: 3400pts
 //* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
 
