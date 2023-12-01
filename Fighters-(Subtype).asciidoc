@@ -11,3 +11,4 @@ These classes (Excluding Scouts) also get a bonus of 20 additional points (on to
 //* LINK[Primary Drone] (XQ)
 * https://github.com/LampFucker/LSN-Server/wiki/VTOL-Aircraft[VTOL] (V)
 * https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft] (S)
+* https://github.com/LampFucker/LSN-Server/wiki/Cargo-Plane[Cargo Plane] (CP)
