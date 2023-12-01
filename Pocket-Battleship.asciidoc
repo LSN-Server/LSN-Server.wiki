@@ -16,7 +16,7 @@ Pictured: _Crimson Maiden_ outside the Naval Nexus. Note the 400mm(16in) Main Ar
 * Max Non-Forward Engines (Per Side): 12
 * Weapon Points: 2000pts
 //* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
 
