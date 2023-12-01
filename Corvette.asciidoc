@@ -15,7 +15,7 @@ Pictured: UES - Frontline
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 600pts
 //* Projector Allowed: FALSE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: Phalanx (at 75pts)
 
