@@ -17,7 +17,7 @@ Pictured: UES - Frontline
 * Projector Allowed: FALSE
 * Can Capture Zones: TRUE
 * Can be Unmanned: FALSE
-* Exclusive Weapons: Phalanx (at 75pts)
+//* Exclusive Weapons: Phalanx (at 75pts)
 
 == Usage ==
 
