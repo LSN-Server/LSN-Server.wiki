@@ -15,7 +15,7 @@ Pictured: UES - Frontline in transit
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 200pts
 //* Projector Allowed: FALSE
-* Can Capture Zones: TRUE
+//* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
 * Vehicle Spawns: 5x any ground class
