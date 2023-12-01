@@ -20,7 +20,7 @@ Pictured: _Taxon_ in open waters
 * Can Capture Zones: TRUE
 * Can be Unmanned: TRUE
 * Exclusive Weapons: NONE
-* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x13), Bombers (x2)
+* Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x13), Bombers (Class) (x2)
 
 == Usage ==
 
