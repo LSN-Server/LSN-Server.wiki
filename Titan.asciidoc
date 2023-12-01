@@ -15,10 +15,10 @@ Pictured: _Maelstrom_ in open waters.
 * Max Weapon Caliber: 500mm (20in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 8000pts
-* Projector Allowed: TRUE
+//* Projector Allowed: TRUE
 * Can Capture Zones: TRUE
-* Can be Unmanned: FALSE
-* Exclusive Weapons: NONE
+//* Can be Unmanned: FALSE
+//* Exclusive Weapons: NONE
 
 == Usage ==
 
