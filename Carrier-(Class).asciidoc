@@ -2,7 +2,7 @@
 
 Carriers are the most basic form of the Carrier subtype. Compared to other types, they balance out striking power, size, and speed making a ggod jack-of-all trades.
 
-Unlike smaller carrier types, the traditional carrier can field any aircraft (with the exception of Ground Attack Aircraft). This allows it to be more aggressive with its attacks.
+Unlike smaller carrier types, the traditional carrier can field a larger number of fighters and bombers. This allows it to be more aggressive with its attacks.
 
 image::https://user-images.githubusercontent.com/118129493/212154481-1a2edbbc-9558-4316-8a23-a5d799786cf7.jpg[IPR - Odious in coastal waters]
 Pictured: IPR - Odious in coastal waters
