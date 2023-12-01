@@ -12,9 +12,3 @@ For aircraft, they can be divided into two different types:
 
 * https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
 * LINK[Bombers]
-
-== Misc. Aircraft ==
-
-For aircraft that do not fit either category:
-
-* https://github.com/LampFucker/LSN-Server/wiki/Attack-Aircraft[Attack Aircraft] (A) [Will Be Moved to Bombers Group]
