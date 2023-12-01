@@ -15,10 +15,10 @@ Pictured: TIN - Zweihänder in open waters.
 * Max Weapon Caliber: 203mm (8in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 2500pts
-* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
-* Can be Unmanned: TRUE
-* Exclusive Weapons: NONE
+//* Projector Allowed: TRUE
+//* Can Capture Zones: TRUE
+//* Can be Unmanned: TRUE
+//* Exclusive Weapons: NONE
 * Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x24), Bombers (Subtype) (x6)
 
 == Usage ==
