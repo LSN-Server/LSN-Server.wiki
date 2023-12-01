@@ -15,12 +15,12 @@ Cruiser classes include:
 
 * https://github.com/LampFucker/LSN-Server/wiki/Light-Cruiser[Light Cruiser] (CL)
 * https://github.com/LampFucker/LSN-Server/wiki/Heavy-Cruiser[Heavy Cruiser] (CH)
-* https://github.com/LampFucker/LSN-Server/wiki/Missile-Cruisers[Missile Cruiser] (CHG)
+//* https://github.com/LampFucker/LSN-Server/wiki/Missile-Cruisers[Missile Cruiser] (CHG)
 * https://github.com/LampFucker/LSN-Server/wiki/Pocket-Battleship[Pocket Battleship] (BBP)
 
 == See Also ==
 
-* https://github.com/LampFucker/LSN-Server/wiki/Ground-Effect-Vehicle[Ground Effect Vehicle]
+//* https://github.com/LampFucker/LSN-Server/wiki/Ground-Effect-Vehicle[Ground Effect Vehicle]
 //* LINK[Brig] (BR)
 //* LINK[Bargue] (BG)
 * https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Modern)[Frigate (Modern)] (FFG)
