@@ -11,7 +11,7 @@ Pictured: UES - Frontline
 * Abbreviation: CO
 * Block Count (Large Grid): 1000-2000
 //* Max Speed: 70m/s
-* Max Weapon Caliber: 150mm (6in)
+* Max Weapon Caliber: 152mm (6in)
 * Max Non-Forward Engines (Per Side): 2
 * Weapon Points: 600pts
 //* Projector Allowed: FALSE
