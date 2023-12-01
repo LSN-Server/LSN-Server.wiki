@@ -13,8 +13,8 @@ Destroyer Classes include:
 
 * https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer] (DD)
 * https://github.com/LampFucker/LSN-Server/wiki/Destroyer-Leaders[Destroyer-Leader] (DL)
-* https://github.com/LampFucker/LSN-Server/wiki/Missile-Destroyer[Missile Destroyer] (DDG)
-* https://github.com/LampFucker/LSN-Server/wiki/Submarine[Submarine] (SS)
+//* https://github.com/LampFucker/LSN-Server/wiki/Missile-Destroyer[Missile Destroyer] (DDG)
+//* https://github.com/LampFucker/LSN-Server/wiki/Submarine[Submarine] (SS)
 * https://github.com/LampFucker/LSN-Server/wiki/Frigate-(Modern)[Frigate (Modern)] (FFG)
 * https://github.com/LampFucker/LSN-Server/wiki/River-Monitor[River Monitor] (RM)
 
