@@ -15,10 +15,10 @@ Pictured: IPR - Giga Chad at anchor.
 * Max Weapon Caliber: 300mm (12in)
 //* Max Non-Forward Engines (Per Side): XX
 * Weapon Points: 4000pts
-* Projector Allowed: TRUE
-* Can Capture Zones: TRUE
-* Can be Unmanned: TRUE
-* Exclusive Weapons: NONE
+//* Projector Allowed: TRUE
+//* Can Capture Zones: TRUE
+//* Can be Unmanned: TRUE
+//* Exclusive Weapons: NONE
 * Aircraft Types: https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters (Subtype)] (x50), Bombers (Subtype) (x10)
 
 == Usage ==
