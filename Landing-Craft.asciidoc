@@ -1,7 +1,5 @@
 == Landing Craft (LC) ==
 
-**ATTENTION: This Class is an optional substitute a https://github.com/LampFucker/LSN-Server/wiki/Cargo-Ship[Cargo Ship] Spawn**
-
 Landing Craft are a category of ship that facilitate the transport and landing of tanks and other ground vehicles. As such, they are allowed to spawn tanks.
 
 image::https://user-images.githubusercontent.com/118129493/218193763-e3828eac-4ad9-43f7-8828-e6caa52d6518.jpg[UES - Frontline in transit]
