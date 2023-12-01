@@ -2,13 +2,13 @@
 
 Capitals are the highest concentration of firepower in LSN naval events. Able to engage and win against almost any target of lower size, their presence (and lack of thereof) can significantly alter the course of an engagement. Despite this, they make up very few spawns, making them extremely high-value targets as well.
 
-All Classes of this category can spawn:
-
-* 2x Helicopters
-* 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
-* 2x https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Boats]
-* 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
-
+//All Classes of this category can spawn:
+//
+//* 2x Helicopters
+//* 2x https://github.com/LampFucker/LSN-Server/wiki/Scout-Aircraft[Scout Aircraft]
+//* 2x https://github.com/FlatulentMoth/LSN-Server/wiki/Scout-Vessel[Scout Boats]
+//* 2x https://github.com/LampFucker/LSN-Server/wiki/Hovercraft[Hovercrafts]
+//
 == Classes ==
 
 Capital classes include:
