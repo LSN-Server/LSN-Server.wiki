@@ -12,11 +12,11 @@ Pictured: AF-12 Hovering over Naval Nexus.
 //* Max Speed: XXm/s
 //* Max Weapon Caliber: XXXmm (XXin)
 //* Max Non-Forward Engines (Per Side): XX
-* Weapon Points: 80pts (+20 reserved for MGs)
+* Weapon Points: 100pts (Max of 80pts in Missiles)
 //* Projector Allowed: BOOL
 //* Can Capture Zones: BOOL
 * Can be Unmanned: FALSE
-* Exclusive Weapons: AIM-7, AIM-9, AIM-54, AIM-120, AIM-603
+* Exclusive Weapons: AIM-7, AIM-9
 * Other Notes: may have upwards facing thrust
 
 == Usage ==
