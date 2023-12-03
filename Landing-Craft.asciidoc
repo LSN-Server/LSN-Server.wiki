@@ -18,7 +18,7 @@ Pictured: UES - Frontline in transit
 //* Can Capture Zones: TRUE
 //* Can be Unmanned: FALSE
 //* Exclusive Weapons: NONE
-* Vehicle Spawns: 5x Main Battle Tank/Armed Truck/Truck
+* Vehicle Spawns: 5x Main Battle Tank/Truck
 
 == Usage ==
 
