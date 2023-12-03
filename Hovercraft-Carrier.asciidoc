@@ -19,7 +19,7 @@ Hovercraft carriers are a lighter, faster alternative to a landing craft
 //* Can Capture Zones: FALSE
 //* Can be Unmanned: FALSE
 * Exclusive Blocks: Hover Engines
-* Vehicle Spawns: 5x Main Battle Tank/Armed Truck/Truck
+* Vehicle Spawns: 5x Main Battle Tank/Truck
 
 == Usage ==
 
