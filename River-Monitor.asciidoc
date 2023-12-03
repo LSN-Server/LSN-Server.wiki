@@ -1,6 +1,6 @@
 == River Monitor (RM) ==
 
-**ATTENTION: This Class is an optional substitute a https://github.com/LampFucker/LSN-Server/wiki/Destroyer-(Class)[Destroyer] Spawn**
+**ATTENTION: This Class is an optional substitute a https://github.com/FlatulentMoth/LSN-Server/wiki/Destroyer-Leaders[Destroyer-Leader] Spawn**
 
 Based on the various riverine warships of the 1860-1960 period. These ships are characterized by carrying disproportionately-sized weapons, and great for situations you need to punch above your weight.
 
