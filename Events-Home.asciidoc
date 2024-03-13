@@ -12,3 +12,4 @@ To see our Event Classes, check out these links below:
 
 * For https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes] go here!
 * For https://github.com/LampFucker/LSN-Server/wiki/Aircraft-Classes[Aircraft Classes] go here!
+* For https://github.com/FlatulentMoth/LSN-Server/wiki/Tank-Classes[Land Classes] go here!
