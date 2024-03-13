@@ -2,6 +2,7 @@
 
 
 = Land Classes =
+
 == Main Battle Tank (MT) ==
 
 image::https://github.com/FlatulentMoth/LSN-Server/assets/118129493/274135f6-ec0c-4fab-856f-62fa0ca33709[ SI MACVU Mk II]
