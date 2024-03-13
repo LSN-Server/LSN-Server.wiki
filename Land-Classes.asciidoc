@@ -1,4 +1,11 @@
+= Overview =
 
+This page will outline the rules for ground vehicles in _most_ LSN events. We intentionally kept the rules simple, to allow more creativity in land battles.
+
+Only rules for land vehicles are:
+. They cannot fly
+. They must fit into one of the below categories
+. Turret blocks, Custom turret AI, and turret slaving are all disallowed
 
 
 = Land Classes =
