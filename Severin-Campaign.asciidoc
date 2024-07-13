@@ -24,7 +24,7 @@ However, with the experience gained from fighting Burger Chaos, the Tyranid outb
 
 == The Purification of Pertam ==
 
-With the defense of the Severin Sector becoming more desperate by the day, the McCentralCommitee™ enlisted the help of BSI to create one of the greatest scorced earth weapons ever made - The McPlayPen™ - a series of towers which when activated across a planet are capable of condensing the planet into a black hole.
+With the defense of the Severin Sector becoming more desperate by the day, the McCentralCommitee™ enlisted the help of https://github.com/LampFucker/LSN-Server/wiki/Broban-Science-Industries[BSI] to create one of the greatest scorced earth weapons ever made - The McPlayPen™ - a series of towers which when activated across a planet are capable of condensing the planet into a black hole.
 
 After a week-long defense of the towers, the weapon was nearly ready to be deployed when the forces of Burger Chaos began preparing for a focused counterattack on the primary command tower.
 
