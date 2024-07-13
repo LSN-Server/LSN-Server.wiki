@@ -28,12 +28,13 @@ With the defense of the Severin Sector becoming more desperate by the day, the M
 
 After a week-long defense of the towers, the weapon was nearly ready to be deployed when the forces of Burger Chaos began preparing for a focused counterattack on the primary command tower.
 
-As such, a fleet was quickly put together to break through the assembled Burger Fleet above the planet, and deploy the McMarines™ to disrupt the counterattack. This fleet consisted of:
+As such, a fleet was quickly put together to break through the assembled Burger Fleet above the planet, and deploy the McMarines™ to disrupt the counterattack. The defending fleet consisted of:
 
-* IPR _Mammoth_ (titan)
+* IPR _Mammoth_ (titan, flagship)
 * CMB _CalabiYau_ (cruiser)
 * TTC _Imperator Roosevelt_ (cruiser)
 * TTC _Immolator_ (cruiser)
-* IPR _Maxine_ (destroyer)
+* AHR _Maxine_ (destroyer)
 * TTC _Albacore_ (frigate)
 * BRD _Frontline_ (frigate)
+
