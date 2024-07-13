@@ -19,4 +19,4 @@ After increasing reports of mutiny on the planet of Yahvic, McMarine™ Unit 42 
 
 In the wake of the Hamburgular Heresy, control of much of the galaxy had been lost from the McDonald's® Megacorp™. In an effort to retake the galaxy, several smaller campaigns were waged across the galaxy.
 
-* Severin Campaign
+* https://github.com/FlatulentMoth/LSN-Server/wiki/Severin-Campaign[Severin Campaign]
