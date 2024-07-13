@@ -15,7 +15,7 @@
 * LINK[Tardigrade Trading Conglomerate] (TTC)
 //* LINK[Deep Rock Galactic] (DRG)
 * LINK[The Combine] (CMB)
-* https://wh40k.lexicanum.com/wiki/Tyranid{Tyranids)
+* https://wh40k.lexicanum.com/wiki/Tyranid[Tyranids]
 
 === List of Dead Factions ===
 
