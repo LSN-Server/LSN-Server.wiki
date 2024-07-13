@@ -5,7 +5,6 @@
 * https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™]
 * https://github.com/LampFucker/LSN-Server/wiki/Burger-King[Burger King]
 * https://github.com/LampFucker/LSN-Server/wiki/Broban-Science-Industries[Broban Science Industries] (BSI)
-* LINK[McOliveGarden™]
 * LINK[EggTech™]
 //* LINK[Arby's Corporation]
 //* LINK[Wendy's]
