@@ -7,14 +7,15 @@
 * https://github.com/LampFucker/LSN-Server/wiki/Broban-Science-Industries[Broban Science Industries] (BSI)
 * LINK[McOliveGarden™]
 * LINK[EggTech™]
-* LINK[Arby's Corporation]
-* LINK[Wendy's]
+//* LINK[Arby's Corporation]
+//* LINK[Wendy's]
 * LINK[Interplanetary Raiders] (IPR)
-* LINK[Dismemberment Porn Gang] (DPG)
-* LINK[North Atlantic Treaty Obliterator] (NATO)
+//* LINK[Dismemberment Porn Gang] (DPG)
+//* LINK[North Atlantic Treaty Obliterator] (NATO)
 * LINK[Tardigrade Trading Conglomerate] (TTC)
-* LINK[Deep Rock Galactic] (DRG)
-//* LINK[The Combine] (CMB)
+//* LINK[Deep Rock Galactic] (DRG)
+* LINK[The Combine] (CMB)
+* https://wh40k.lexicanum.com/wiki/Tyranid{Tyranids)
 
 === List of Dead Factions ===
 
