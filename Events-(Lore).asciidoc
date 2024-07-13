@@ -6,3 +6,4 @@ Here lies a comprehensive timeline of events in the age of the McDonald's® Mega
 
 * https://github.com/LampFucker/LSN-Server/wiki/The-Great-Cordelian-War[The Great Cordelian War] (2972-2977)
 * https://github.com/FlatulentMoth/LSN-Server/wiki/The-Hamburgular-Heresy[The Hamburgular Heresy] (3433-3435)
+ * https://github.com/FlatulentMoth/LSN-Server/wiki/Severin-Campaign[Severin Campaign]
