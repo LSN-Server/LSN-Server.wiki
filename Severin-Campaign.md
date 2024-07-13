@@ -1,0 +1,1 @@
+**This is one of many campaigns that took place during the https://github.com/FlatulentMoth/LSN-Server/wiki/The-Hamburgular-Heresy[Hamburgular Heresy]**
