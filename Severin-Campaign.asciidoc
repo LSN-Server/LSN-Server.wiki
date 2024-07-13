@@ -2,4 +2,4 @@
 
 == Background ==
 
-After the Hamburgular Heresy, the ruinous forces of Burger Chaos became emboldened and began a mass campaign of conquering sectors formerly controlled by https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's®].
+After the Hamburgular Heresy, the ruinous forces of https://github.com/LampFucker/LSN-Server/wiki/Burger-Chaos[Burger Chaos] became emboldened and began a mass campaign of conquering sectors formerly controlled by https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's®].
