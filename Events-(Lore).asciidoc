@@ -2,7 +2,7 @@
 
 Here lies a comprehensive timeline of events in the age of the https://github.com/FlatulentMoth/LSN-Server/wiki/McDonald%E2%80%99s%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™].
 
-All of these events are in some way based on _actual_ server events.
+All of these events are in _some_ way based on actual server events.
 
 === timeline ===
 
