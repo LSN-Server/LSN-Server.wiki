@@ -34,6 +34,6 @@ As such, a fleet was quickly put together to break through the assembled Burger 
 * CMB _CalabiYau_ (cruiser)
 * TTC _Imperator Roosevelt_ (cruiser)
 * TTC _Immolator_ (cruiser)
-* VRM _Maxine_ (destroyer)
+* AHR _Maxine_ (destroyer)
 * TTC _Albacore_ (frigate)
 * BRD _Frontline_ (frigate)
