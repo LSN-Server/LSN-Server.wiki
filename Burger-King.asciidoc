@@ -24,6 +24,7 @@ The countryside of the Burger Kingdom is dotted with small villages and cottages
 
 * Crusader Mk. I Tank - A cheap, disposable infantry-support tank used by Burger Kingdom forces throughout history.
 * Regent-class Battlecruiser - An old, diminutive ship by modern standards, these were built en masse and make up the bulk of the Royal Burger Navy
+* Majestic-class Carrier - A simple, cheap carrier great for bringing starfighters across the vastness of space.
 
 === See Also ===
 
