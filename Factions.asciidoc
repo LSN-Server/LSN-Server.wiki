@@ -1,5 +1,9 @@
 == Factions ==
 
+This Page maintains a list of major factions in the McLore™.
+
+As a heads up, some of these links will redirect you to an entry in our discord's #faction-lore channel (where users can share their faction lore)
+
 === List of Current Factions ===
 
 * https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™]
