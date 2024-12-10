@@ -1,6 +1,6 @@
 = Bubbles =
 
-image::https://64.media.tumblr.com/e922df382f826da5557b26cfbb0d012b/tumblr_mrhcv26pNr1rb0vopo1_640.jpg[bubbles]
+image::https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOrNBs350jarGy_m1M44BCOU_tARDk7mVmPss3_RpYwFTfKvr2Z6xQxwPUx7To5-2Lj34&usqp=CAU[bubbles]
 //(optional) swap the image link with a link to your character icon
 
 //Type about your character below
