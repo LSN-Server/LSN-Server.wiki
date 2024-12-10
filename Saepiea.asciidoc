@@ -5,3 +5,6 @@ image::https://github.com/user-attachments/assets/30dd4a79-4e15-4a89-99d6-3ca618
 Pictured: A Saepiea
 
 This species molded in the Gene-Vaults of Terra, may be one of its greatest abominations. By combining Homonin and Cuttlefish DNA, an abomination was born, The Saepiae possess latent Psionic abilities and extreme intelligence.
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/Bestiary[Bestiary]
