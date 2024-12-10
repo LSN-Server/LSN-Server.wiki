@@ -1,4 +1,4 @@
-== McLiberalism™ ==
+= McLiberalism™ =
 
 McLiberalism™ is the social, cultural, and political ideology of the https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™].
 
@@ -9,7 +9,7 @@ Culturally, McLiberalists believe in the superiority of McDonald's® and its pro
 image::https://user-images.githubusercontent.com/118129493/230509520-222928fa-5406-4d6a-90fb-e1c378eca8bd.png[Pictured: McDonald's® McPropaganda™]
 Pictured: McDonald's® McPropaganda™
 
-=== Culture ===
+== Culture ==
 
 McLiberalists primarily worship either the McGod™ or Ewan McGreggor (though the latter has lost popularity in recent years).
 
@@ -17,12 +17,12 @@ However, compared to the early-mid 3rd Millenium, the quality of life of the ave
 
 McLiberal worlds typically feature the use of gothic or brutalist architecture, depending on the world's needs. This preference has been known to bleed outwards into art and architecture in general. However, worlds that convert to McLiberalism™ from other archaic ideologies often retain their artistic culture, finding unique ways to use it to contribute to the wealth of McDonald's as a whole.
 
-=== Governement ===
+== Governement ==
 
 McLiberal societies usually are aligned with the McDonald's® Megacorp™, often being vassal states of the Megacorp™. Those that are vassals are usually operated similar to bureaus under the Megacorp™. However, non-vassals often have a different approach, often taking to corporate decisions of McDonald's® as scripture and implementing them as law.
 
 Regardless of affiliation, McLiberal governments all value free-market capitalism and interventionism. Despite this, states with such an ideology often have a myriad of different domestic lifestyles. Additionally, McLiberal governments also are staunchly opposed to https://github.com/LampFucker/LSN-Server/wiki/Burger-Chaos[Burger Chaos] as an ideology, as it presents itself as both a direct threat and political rival to McLiberalism™
 
-=== See Also ===
+== See Also ==
 
 * https://github.com/LampFucker/LSN-Server/wiki/Ideologies[Ideologies]
