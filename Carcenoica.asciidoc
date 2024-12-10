@@ -4,3 +4,6 @@ image::https://github.com/user-attachments/assets/0c3a3cb4-cdb2-4032-887c-68bba5
 Pictured: Homarus, a Carcenoica
 
 Carcenoica are part-crab, part-human creatures that generally live as a hivemind. However, it is not uncommon for some members to become detached from the hive mind.
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/Bestiary[Bestiary]
