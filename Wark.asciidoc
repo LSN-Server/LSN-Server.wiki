@@ -1,0 +1,10 @@
+= Wark =
+
+image::https://github.com/user-attachments/assets/b752f6bf-4cc5-4857-98f9-c9523042186d[Gargant]
+
+Pictured: A Wark Gargant
+
+A clone-rotted member of the Bulwark, they do possess the ability of freewill and sometimes do not work for the Bulwarks endless gains. They posses a latent psionic ability when it comes to luck and making things work.
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/Bestiary[Bestiary]
