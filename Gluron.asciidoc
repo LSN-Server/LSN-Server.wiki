@@ -1,6 +1,5 @@
 = Gluron = 
 
-https://www.google.com/urlsa=i&url=https%3A%2F%2Fwww.tiktok.com%2F%40tiggy__skibbles&psig=AOvVaw3KiOoNrfPevmNksBhDXFpz&ust=1733953325680000&source=images&cd=vfe&opi=89978449&ved=0CBQQjRxqFwoTCJidpdKVnooDFQAAAAAdAAAAABAE
-![image](https://github.com/user-attachments/assets/cb5c3dcd-ae90-445a-a371-a258248b02eb)
+image::https://github.com/user-attachments/assets/cb5c3dcd-ae90-445a-a371-a258248b02eb
 
 Pictured: Tiggy Skibbles, a gluron
