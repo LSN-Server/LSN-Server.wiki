@@ -12,4 +12,5 @@ Despite this diversity, the McGalaxy™ is still human-dominated.
 * https://github.com/LSN-Server/LSN-Server/wiki/Gluron[Gluron]
 * https://en.wikipedia.org/wiki/Human[Human (Best)]
 * https://github.com/LSN-Server/LSN-Server/wiki/Saepiea[Saepiea]
+* https://github.com/LSN-Server/LSN-Server/wiki/Tsagaan[Tsagaan]
 * https://github.com/LSN-Server/LSN-Server/wiki/Wyrmling[Wyrmling]
