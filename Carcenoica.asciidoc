@@ -1,6 +1,6 @@
 = Carcenoica =
 
-image::https://github.com/user-attachments/assets/10968fbc-c4a2-489b-81fb-36f1be28f50a[Homarus]
+image::https://github.com/user-attachments/assets/0c3a3cb4-cdb2-4032-887c-68bba52c304c[Homarus]
 Pictured: Homarus, a Carcenoica
 
 Carcenoica are part-crab, part-human creatures that generally live as a hivemind. However, it is not uncommon for some members to become detached from the hive mind.
