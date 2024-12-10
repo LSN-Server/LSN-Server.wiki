@@ -1,0 +1,11 @@
+= Bubbles =
+
+image::https://64.media.tumblr.com/e922df382f826da5557b26cfbb0d012b/tumblr_mrhcv26pNr1rb0vopo1_640.jpg[bubbles]
+//(optional) swap the image link with a link to your character icon
+
+//Type about your character below
+Bubbles is a periodic inclusion in the https://github.com/LSN-Server/LSN-Server/wiki/Slap%E2%80%90A%E2%80%90Hoe-Files[Slap-A-Hoe Files] Party. Unlike other https://github.com/LSN-Server/LSN-Server/wiki/Saepiea[Saepiea], Bubbles had rather weak psionic powers, and instead decided to work out following being relentlessly bullied in his childhood.
+//
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/Characters[Characters]
