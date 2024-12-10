@@ -2,7 +2,7 @@
 
 The Slap-A-Hoe Files are a recently-released set of classified files on a group of idiots exposing a conspiratorial plot relating to the Slap-A-Hoe Casino. Much of this centers around the planet of Julob.
 
-Characters involved in these files can be found [HERE]
+Characters involved in these files can be found https://github.com/LSN-Server/LSN-Server/wiki/Characters[HERE]
 
 == Act I ==
 
