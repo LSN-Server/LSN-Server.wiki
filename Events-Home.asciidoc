@@ -1,15 +1,17 @@
-Welcome to our LSN event homepage! Here you will have resources for rules and limitations regarding LSN Naval, Air, and Ground events!
+This Page is Currently Under Cunstruction
 
-== Event Rules ==
+//Welcome to our LSN event homepage! Here you will have resources for rules and limitations regarding LSN Naval, Air, and Ground events!
 
-Check out https://docs.google.com/document/d/1R50BH4nwuZQRbBSccF7oS0ZmfpeKfyOLejvoMl09K-k/edit[here] for our event rules!
+//== Event Rules ==
 
-Additionally check out our https://docs.google.com/spreadsheets/d/1wPQ_KFz_s4Ts0QFo1M5EDu28QruHRVopLwVYsdcp_58/edit#gid=1291724569[Weapon/Class sheet]!
+//Check out https://docs.google.com/document/d/1R50BH4nwuZQRbBSccF7oS0ZmfpeKfyOLejvoMl09K-k/edit[here] for our event rules!
 
-== Event Classes ==
+//Additionally check out our https://docs.google.com/spreadsheets/d/1wPQ_KFz_s4Ts0QFo1M5EDu28QruHRVopLwVYsdcp_58/edit#gid=1291724569[Weapon/Class sheet]!
 
-To see our Event Classes, check out these links below:
+//== Event Classes ==
 
-* For https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes] go here!
-* For https://github.com/LampFucker/LSN-Server/wiki/Aircraft-Classes[Aircraft Classes] go here!
-* For https://github.com/FlatulentMoth/LSN-Server/wiki/Land-Classes[Land Classes] go here!
+//To see our Event Classes, check out these links below:
+
+//* For https://github.com/LampFucker/LSN-Server/wiki/Ship-Classes[Ship Classes] go here!
+//* For https://github.com/LampFucker/LSN-Server/wiki/Aircraft-Classes[Aircraft Classes] go here!
+//* For https://github.com/FlatulentMoth/LSN-Server/wiki/Land-Classes[Land Classes] go here!
