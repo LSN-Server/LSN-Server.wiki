@@ -1,4 +1,4 @@
-== McDonald's® Megacorp™ ==
+= McDonald's® Megacorp™ =
 
 The McDonald's® Megacorp™ (sometimes called the McImperium™) is a human faction that follows the ideas of https://github.com/LampFucker/LSN-Server/wiki/McLiberalism%E2%84%A2[McLiberalism™].
 
