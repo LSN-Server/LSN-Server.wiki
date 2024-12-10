@@ -3,3 +3,6 @@
 Here, you can find a detailed description of every species that exists in the McGalaxy™
 
 == By Species ==
+
+* https://github.com/LSN-Server/LSN-Server/wiki/Gluron[Gluron]
+* https://en.wikipedia.org/wiki/Human[Human (Best)]
