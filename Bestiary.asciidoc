@@ -16,5 +16,5 @@ Despite this diversity, the McGalaxy™ is still human-dominated.
 * https://github.com/LSN-Server/LSN-Server/wiki/Saepiea[Saepiea]
 * https://github.com/LSN-Server/LSN-Server/wiki/Tsagaan[Tsagaan]
 * https://github.com/LSN-Server/LSN-Server/wiki/Wark[Wark]
-* https://github.com/LSN-Server/LSN-Server/wiki/The-Weave[Weave]
+* https://github.com/LSN-Server/LSN-Server/wiki/The-Weave[Weave (Twineling)]
 * https://github.com/LSN-Server/LSN-Server/wiki/Wyrmling[Wyrmling]
