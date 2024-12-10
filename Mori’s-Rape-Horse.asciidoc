@@ -1,6 +1,6 @@
 = Mori's Rape Horse =
 
-image::https://en.wikipedia.org/wiki/File:Points_of_a_horse.jpg[horse]
+image::https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Points_of_a_horse.jpg/330px-Points_of_a_horse.jpg[horse]
 //(optional) swap the image link with a link to your character icon
 
 //Type about your character below
