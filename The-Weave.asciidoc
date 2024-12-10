@@ -1,0 +1,9 @@
+= The Weave =
+
+image::https://github.com/user-attachments/assets/a19eefc6-5ec5-4fc2-9c02-e3e92e3d8ef1[Weave]
+Pictured: A member of The Weave
+
+One of the few sentient Alien species known in the Galaxy are the Weave. Their psionic powers are unrivaled, the best Tsagaan cannot even compete with their psychic mastery. The Weave get their name due to their maintenance of the “Weave”, a warp-based communication device that allows FTL communications. 
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/Bestiary[Bestiary]
