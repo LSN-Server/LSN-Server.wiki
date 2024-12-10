@@ -15,3 +15,4 @@
 *** https://github.com/LampFucker/LSN-Server/wiki/Factions[Factions]
 *** https://github.com/LampFucker/LSN-Server/wiki/Events-(Lore)[Historical Events]
 *** https://github.com/LampFucker/LSN-Server/wiki/Ideologies[Ideologies]
+*** https://github.com/LSN-Server/LSN-Server/wiki/Characters[Characters]
