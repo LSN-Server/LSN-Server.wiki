@@ -7,3 +7,6 @@ Pictured: Tiggy Skibbles, a gluron
 Glurons are human-like creatures that reside on the Bio-ship Known as Deedle. Here, they are blissfully unaware of the larger world, as temporal anomalies make the ship appear much larger than it actually is. Notably Deedle, their home will have many villages in close proximity (in real space). Despite this, the time to travel between these villages can vary day-to-day, as shown by the village of Morgmog.
 
 It is believed that Glurons were at one point humans. The bio-ship Deedle has actually been linked to the exodus of _New Jersey_ during the Ancap Wars. It is believed that before this flight, the company known as "GummoCorp" created the entity known as Zorgop, the creator of The Monolith, which the Glurons, along with their leader the Babbahermeeni worship. It has been suggested by xenologists that somehow, Zorgop turned the population of New Jersey into glurons.
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/Bestiary[Bestiary]
