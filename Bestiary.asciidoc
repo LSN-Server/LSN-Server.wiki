@@ -6,5 +6,7 @@ Despite this diversity, the McGalaxy™ is still human-dominated.
 
 == By Species ==
 
+* https://github.com/LSN-Server/LSN-Server/wiki/Carcenoica[Carcenoica]
 * https://github.com/LSN-Server/LSN-Server/wiki/Gluron[Gluron]
 * https://en.wikipedia.org/wiki/Human[Human (Best)]
+* https://github.com/LSN-Server/LSN-Server/wiki/Wyrmling[Wyrmling]
