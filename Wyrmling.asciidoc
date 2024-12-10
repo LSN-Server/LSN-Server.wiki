@@ -1,5 +1,7 @@
 = Wyrmling =
+
 image::https://github.com/user-attachments/assets/d6c02efc-bac2-4cf4-8e0c-2a4e403fae94[Wyrmling]
+
 Pictured: A Wyrmling
 
 Wyrmlings are Silicon-based lifeforms that take on the appearance of dragons of old.
