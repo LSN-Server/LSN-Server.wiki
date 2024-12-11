@@ -12,7 +12,7 @@ As a feudal state, the Kingdom is broken down into 62 provinces ruled by local l
 
 Provinces and tributaries have their taxes and tribute quotas based on how productive their populace was in the last fiscal year. Each feudal lord helps the Burger King govern in a specific area (those being: War, Population Growth, Political Stability, and Monetary Growth), each having their own dedicated agency to achieve their set goals.. naturally, this system if flawed and is littered with corruption on almost every level.
 
-Additionally, the kingdom is closed off to free markets. Consequently, those hidden from the light of the McGod™ will likely never taste a glorious Big Mac™ again.
+Additionally, the kingdom is closed off to free markets. Consequently, those hidden from the light of the https://github.com/LSN-Server/LSN-Server/wiki/McGod%E2%84%A2[McGod™] will likely never taste a glorious Big Mac™ again.
 
 == Culture ==
 
