@@ -11,7 +11,7 @@ Pictured: McDonald's® Architecture
 
 As a McLiberalist Society, McDonald's® values free-market capitalism and interventionism as it helps the Megacorp™ expand its reach across the galaxy. 
 
-Particularly, the McDonald's® Megacorp™ is ruled by an elected council that is headed by the McGod™. This council operates in a way similar to Nordic-style social democracy. However, it has the distinction of being a Technocratic state as well, and thus legally requires intelligence in those elected to the council.
+Particularly, the McDonald's® Megacorp™ is ruled by an elected council that is headed by the https://github.com/LSN-Server/LSN-Server/wiki/McGod%E2%84%A2[McGod™]. This council operates in a way similar to Nordic-style social democracy. However, it has the distinction of being a Technocratic state as well, and thus legally requires intelligence in those elected to the council.
 
 Those elected to the council server a four-year term, representing their administrative region. Each council member gets one vote, and as of late, there are 11 regions. This council rules from the capital city of Ancapistan on Earth (referred to as _Holy Terra_ by the more religious citizens). The McGod™ oversees this council, and has the sole discretion of overriding any decision made by the council.
 
