@@ -7,7 +7,7 @@ As a heads up, some of these links will redirect you to an entry in our discord'
 === List of Current Factions ===
 
 * https://github.com/LampFucker/LSN-Server/wiki/Broban-Science-Industries[Broban Science Industries] (BSI)
-* https://github.com/LampFucker/LSN-Server/wiki/Burger-King[Burger King]
+* https://github.com/LampFucker/LSN-Server/wiki/Burger-King[Burger King] (BK)
 //* LINK[EggTech™]
 * https://discordapp.com/channels/1165788802791518412/1202794072155095141[FSD]
 * https://discordapp.com/channels/1165788802791518412/1202791372856365126[Interplanetary Raiders] (IPR)
