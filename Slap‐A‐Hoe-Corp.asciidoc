@@ -2,3 +2,14 @@
 
 image::https://steamuserimages-a.akamaihd.net/ugc/2500144346987926572/4EE67E5EF396EE060530C0ABA4BA2B21ED4BF0BC/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true[gamblecore]
 Pictured: The inside of a Slap-A-Hoe Casino Establishment
+
+Slap-A-Hoe Corp is the parent company of the Slap-A-Hoe Casino franchise. Led by Chief Kick-A-Bitch, Slap-A-Hoe Corp is dedicated to providing only the best gambling experience to all parties. As such, Slap-A-Hoe has gained a reputation for being a place where anyone can get rich.
+
+As a McSubsidiary™, Slap-A-Hoe Corp falls under the control of the https://github.com/LSN-Server/LSN-Server/wiki/McDonald%E2%80%99s%C2%AE-Megacorp%E2%84%A2[Mcdonald's® Megacorp™], and thus frequently works with its parent as well as fellow McSubsidiaries™.
+
+One of these joint projects, utilizing experiments involving the McPlayPen™ weapon system and https://github.com/LSN-Server/LSN-Server/wiki/Tiggy-Skibbles[Tiggy Skibbles] became heavily scrutinized upon release to the public, with Tiggy only being saved by a rogue band of idiots.
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/McDonald%E2%80%99s%C2%AE-Megacorp%E2%84%A2[Mcdonald's® Megacorp™]
+* https://github.com/LSN-Server/LSN-Server/wiki/McLiberalism%E2%84%A2[McLiberalism™]
+* https://github.com/LSN-Server/LSN-Server/wiki/Factions[Factions]
