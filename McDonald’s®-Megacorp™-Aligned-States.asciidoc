@@ -5,9 +5,11 @@ This is an exhaustive list of all vassal states and allies of the https://github
 === McDonald's® Megacorp™ Vassal States ===
 
 * https://github.com/LampFucker/LSN-Server/wiki/Broban-Science-Industries[Broban Science Industries] (BSI)
-* https://discordapp.com/channels/1165788802791518412/1202791372856365126[Interplanetary Raiders] (IPR)
-* https://discordapp.com/channels/1165788802791518412/1202424426927493130[Standard Steel Conglomerate] (SSC)
 * https://discordapp.com/channels/1165788802791518412/1202794072155095141[FSD]
+* https://discordapp.com/channels/1165788802791518412/1202791372856365126[Interplanetary Raiders] (IPR)
+* https://github.com/LSN-Server/LSN-Server/wiki/Slap%E2%80%90A%E2%80%90Hoe-Corp[Slap-A-Hoe Corp]
+* https://discordapp.com/channels/1165788802791518412/1202424426927493130[Standard Steel Conglomerate] (SSC)
+
 
 === McDonald's® Megacorp™ Allies ===
 
