@@ -1,0 +1,11 @@
+= Zorgop =
+
+image::https://github.com/user-attachments/assets/e72e7716-3ca7-4aab-b9f8-ec484dfed077[Zorgop]
+Pictured: Zorgop in containment
+
+Zorgop is an extradimensional entity released by GummoCorp. Originally used to create better gumballs, Zorgop eventually went rogue founding his own cult following based around him and the monolith his followers had built.
+
+This faith in Zorgop and his creations is particularly strong among https://github.com/LSN-Server/LSN-Server/wiki/Gluron[Glurons], who venerate the monolith in a similar way to how McCitizenry™ view the McGod™.
+
+== See Also ==
+* https://github.com/LSN-Server/LSN-Server/wiki/Characters[Characters]
