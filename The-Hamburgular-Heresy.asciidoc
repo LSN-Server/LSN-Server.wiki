@@ -25,8 +25,12 @@ After reactivating the Communications Nexus and notifying the McCentralCommittee
 
 * No Survivors
 
-== Retaking The Galaxy ==
+== Part 3: Regaining Control ==
 
 In the wake of the Hamburgular Heresy, control of much of the galaxy had been lost from the McDonald's® Megacorp™. In an effort to retake the galaxy, several smaller campaigns were waged across the galaxy.
 
 * https://github.com/FlatulentMoth/LSN-Server/wiki/Severin-Campaign[Severin Campaign]
+
+== Part 4: Hostile Takeover ==
+
+Despite the McMegacorp®'s best efforts, Burger Chaos forces laid siege to McMegacorp® forces on the planet of McEarth™. In an attempt to break the siege, the Hamburgular focused his forces for one decisive battle at _Cuidad del Ronald_. Due to the McGod™ failing to pay his Lockheed Martin subscription early on, heretic forces were able to gain the upper hand. However, the moment the siege broke, the McGod™ purchased 51% of Burger King's Shares, effectively buying out the forces of https://github.com/LampFucker/LSN-Server/wiki/Burger-King[Burger King].
