@@ -61,3 +61,7 @@ While the threat of Pertam being used as a base by heretics was eliminated, Seve
 == Collapse of the Severin Sector ==
 
 Despite the victory against Burger Chaos, the wormhole known as Severin B proved to cause even more damage to the Megacorp's hold then an occupied Pertam ever would. Following the creation of Severin B, various anomalies started spilling out of the black hole, opening a third front against the McMegacorp™. Now, beset upon on all sides by Heretics, Bugs, and Extradimensional Anomalies, the defense of the system collapsed, and the system now lies wholly contested among the enemies of the McGod™.
+
+== See Also ==
+
+* https://github.com/LSN-Server/LSN-Server/wiki/Events-(Lore)[Historical Events]
