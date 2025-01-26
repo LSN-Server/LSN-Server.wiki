@@ -9,13 +9,13 @@ As a heads up, some of these links will redirect you to an entry in our discord'
 * https://github.com/LampFucker/LSN-Server/wiki/Broban-Science-Industries[Broban Science Industries] (BSI)
 * https://github.com/LampFucker/LSN-Server/wiki/Burger-King[Burger King] (BK)
 //* LINK[EggTech™]
-* https://discordapp.com/channels/1165788802791518412/1202794072155095141[FSD]
-* https://discordapp.com/channels/1165788802791518412/1202791372856365126[Interplanetary Raiders] (IPR)
+//* https://discordapp.com/channels/1165788802791518412/1202794072155095141[FSD]
+//* https://discordapp.com/channels/1165788802791518412/1202791372856365126[Interplanetary Raiders] (IPR)
 * https://github.com/LSN-Server/LSN-Server/wiki/Khobek-Rebellion[Khobek Rebellion]
 * https://github.com/LampFucker/LSN-Server/wiki/McDonald's%C2%AE-Megacorp%E2%84%A2[McDonald's® Megacorp™]
-* https://discordapp.com/channels/1165788802791518412/1202752368337358868[ORION Corporation] (ORION)
+//* https://discordapp.com/channels/1165788802791518412/1202752368337358868[ORION Corporation] (ORION)
 * https://github.com/LSN-Server/LSN-Server/wiki/Slap%E2%80%90A%E2%80%90Hoe-Corp[Slap-A-Hoe Corp]
-* https://discord.com/channels/1165788802791518412/1306748493968183377[Standard Steel Conglomerate] (SSC)
+//* https://discord.com/channels/1165788802791518412/1306748493968183377[Standard Steel Conglomerate] (SSC)
 * https://wh40k.lexicanum.com/wiki/Tyranid[Tyranids]
 
 === List of Dead Factions ===
