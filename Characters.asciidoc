@@ -5,6 +5,7 @@ Over the course of its history, the McLore™ has showcased many characters. You
 == Characters (Alphabetically) ==
 * https://github.com/LSN-Server/LSN-Server/wiki/The-Babbahermeeni[The Babbahermeeni]
 * https://github.com/LSN-Server/LSN-Server/wiki/Bubbles[Bubbles]
+* https://github.com/LSN-Server/LSN-Server/wiki/The-Hamburgular[The Hamburgular]
 * https://github.com/LSN-Server/LSN-Server/wiki/McGod%E2%84%A2[McGod™]
 * https://github.com/LSN-Server/LSN-Server/wiki/Mori's-Rape-Horse[Mori's Rape Horse]
 * https://github.com/LSN-Server/LSN-Server/wiki/Tiggy-Skibbles[Tiggy Skibbles]
