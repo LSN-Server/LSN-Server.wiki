@@ -63,3 +63,7 @@ Mewahontas walks into the room and attempts to activate the device but the squad
 After 'Killing' Mewahontas, they find a message from Chief Kick-A-Bitch stating the following: "Another day another reason why bitches can't be trusted… Project Vault 2-A, is considered a failure. We shall reconvene and weigh our options at Caldoria in the Velkoria Sector."
 
 == Act III ==
+
+== See Also ==
+
+* https://github.com/LSN-Server/LSN-Server/wiki/Events-(Lore)[Historical Events]
