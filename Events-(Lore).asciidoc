@@ -7,6 +7,6 @@ All of these events are in _some_ way based on actual server events.
 === timeline ===
 
 * https://github.com/LampFucker/LSN-Server/wiki/The-Great-Cordelian-War[The Great Cordelian War] (2972-2977)
-* https://github.com/FlatulentMoth/LSN-Server/wiki/The-Hamburgular-Heresy[The Hamburgular Heresy] (3433-____)
-* https://github.com/FlatulentMoth/LSN-Server/wiki/Severin-Campaign[Severin Campaign] (3433)
-* https://github.com/LSN-Server/LSN-Server/wiki/Slap%E2%80%90A%E2%80%90Hoe-Files[Slap-A-Hoe Files] (3???)
+* https://github.com/FlatulentMoth/LSN-Server/wiki/The-Hamburgular-Heresy[The Hamburgular Heresy] (3433-3436)
+* https://github.com/FlatulentMoth/LSN-Server/wiki/Severin-Campaign[Severin Campaign] (3435)
+* https://github.com/LSN-Server/LSN-Server/wiki/Slap%E2%80%90A%E2%80%90Hoe-Files[Slap-A-Hoe Files] (3436)
