@@ -1,7 +1,7 @@
 == Ship Classes ==
 Here you will be able to find all you need to know about the various kinds of ship classes allowed in LSN naval events!
 
-Ship Classes are used to group ship types into broad categories with comparable capabilities. Each class will have a Min/Max Block Count, and limits on Weapon Count, Size, and Point Count. Ships also can trade armor for speed, allowing two comparable ships to vary wildly.
+Ship Classes are used to group ship types into broad categories with comparable capabilities. Each class will have a Min/Max Block Count, and limits on Weapon Count, Size, and https://github.com/LSN-Server/LSN-Server/wiki/Weapon-Points[Point Count]. Ships also can trade armor for speed, allowing two comparable ships to vary wildly.
 
 //* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ships]
 //* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
