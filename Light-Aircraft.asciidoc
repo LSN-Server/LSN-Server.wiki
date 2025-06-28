@@ -2,8 +2,8 @@
 
 Light Aircraft are small aircraft that can serve as fighters or light bombers.
 
-image::https://github.com/user-attachments/assets/5b7fbaf2-5db0-4908-93ff-ddffe33318dc[AF-12 Hovering over Naval Nexus]
-Pictured: AF-12 Hovering over Naval Nexus.
+image::https://github.com/user-attachments/assets/5b7fbaf2-5db0-4908-93ff-ddffe33318dc[AF-20C in Flight]
+Pictured: AF-20C Wyrm in flight.
 
 == Stats ==
 
@@ -19,5 +19,3 @@ Light Fighters are extremely useful utility aircraft. Capable of fulfilling a va
 == See Also ==
 
 * https://github.com/LSN-Server/LSN-Server/wiki/Aircraft-Classes[Aircraft]
-
-![20250628174633_1](https://github.com/user-attachments/assets/5b7fbaf2-5db0-4908-93ff-ddffe33318dc)
