@@ -1,12 +1,10 @@
 == Ship Classes ==
 Here you will be able to find all you need to know about the various kinds of ship classes allowed in LSN naval events!
 
-For simplicity, we have divided all classes into 5 categories: Support Ships, Destroyers, Cruisers, Capitals, and Carriers.
+Ship Classes are used to group ship types into broad categories with comparable capabilities. Each class will have a Min/Max Block Count, and limits on Weapon Count, Size, and Point Count. Ships also can trade armor for speed, allowing two comparable ships to vary wildly.
 
-* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ships]
-* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
-* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
-* https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
-* https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers]
-
-**NOTICE**: Not All ships travel the same speed! Events have a custom version of relative speed that scales speed against block count, meaning smaller ships go faster. Outside of a few specific exceptions, the formula for ship speed as compared to size is both controlled by the server and predicatble.
+//* https://github.com/LampFucker/LSN-Server/wiki/Support-Ships[Support Ships]
+//* https://github.com/LampFucker/LSN-Server/wiki/Destroyers[Destroyers]
+//* https://github.com/LampFucker/LSN-Server/wiki/Cruisers[Cruisers]
+//* https://github.com/LampFucker/LSN-Server/wiki/Capitals[Capitals]
+//* https://github.com/LampFucker/LSN-Server/wiki/Carriers[Carriers]
