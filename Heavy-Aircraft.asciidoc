@@ -1,9 +1,9 @@
-== Heavy Aircraft (LA) ==
+== Heavy Aircraft (HA) ==
 
 Heavy Aircraft are larger, more powerful aircraft. These often come in limited numbers, making them more valuable.
 
-//image::https://github.com/user-attachments/assets/5b7fbaf2-5db0-4908-93ff-ddffe33318dc[AF-20C in Flight]
-//Pictured: AF-20C Wyrm in flight.
+image::https://github.com/user-attachments/assets/4fda1438-1f8b-4f4b-b017-b0a54467c6e7[Steel Raven in Flight]
+Pictured: Steel Raven in flight.
 
 == Stats ==
 
