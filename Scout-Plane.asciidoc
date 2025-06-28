@@ -1,4 +1,4 @@
-*ATTENTION: This class is a substitute for one https://github.com/LSN-Server/LSN-Server/wiki/Light-Aircraft[Light Aircraft]*
+*_ATTENTION: This class is a substitute for one https://github.com/LSN-Server/LSN-Server/wiki/Light-Aircraft[Light Aircraft]_*
 
 == Scout Plane (SP) ==
 
