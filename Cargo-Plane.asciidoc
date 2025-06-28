@@ -4,8 +4,8 @@
 
 Cargo Planes can be used to transfer assets such as ground vehicles via air travel.
 
-image::https://github.com/user-attachments/assets/f955590f-754a-4b28-9755-45389285f553[F-13-X in Flight]
-Pictured: F-13-X Nano in flight.
+image::https://github.com/user-attachments/assets/b5dd1df3-59c3-46aa-90b8-5c84bc9c7025[AT-3G at NS Liberty]
+Pictured: AT-3G at Naval Station Liberty.
 
 == Stats ==
 
