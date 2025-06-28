@@ -1,3 +1,5 @@
+*ATTENTION: This class is a substitute for one https://github.com/LSN-Server/LSN-Server/wiki/Light-Aircraft[Light Aircraft]*
+
 == Scout Plane (SP) ==
 
 Scout Aircraft are small planes useful for locating and shadowing enemy assets.
@@ -11,7 +13,7 @@ Pictured: F-13-X Nano in flight.
 * Block Count (Small Grid): 0-200
 * Max. Weapon Count: 2
 * Weapon Restrictions: Cannot use explosive weapons, turrets, or turret controllers
-
+* Replaces Spawn: 1x https://github.com/LSN-Server/LSN-Server/wiki/Light-Aircraft[Light Aircraft]
 
 == Usage ==
 
