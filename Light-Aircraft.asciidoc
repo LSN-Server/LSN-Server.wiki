@@ -1,0 +1,23 @@
+== Light Aircraft (LA) ==
+
+Light Aircraft are small aircraft that can serve as fighters or light bombers.
+
+image::https://github.com/user-attachments/assets/5b7fbaf2-5db0-4908-93ff-ddffe33318dc[AF-12 Hovering over Naval Nexus]
+Pictured: AF-12 Hovering over Naval Nexus.
+
+== Stats ==
+
+* Abbreviation: LA
+* Block Count (Small Grid): 200-1500
+* Max. Weapon Count: 4
+
+
+== Usage ==
+
+Light Fighters are extremely useful utility aircraft. Capable of fulfilling a variety of duties, these aircraft commonly act as fighters, scouts, and light bombers.
+
+== See Also ==
+
+* https://github.com/LSN-Server/LSN-Server/wiki/Aircraft-Classes[Aircraft]
+
+![20250628174633_1](https://github.com/user-attachments/assets/5b7fbaf2-5db0-4908-93ff-ddffe33318dc)
