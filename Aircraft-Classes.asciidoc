@@ -4,11 +4,14 @@ For events, aircraft often make up an integral part of a fleet action.
 
 Here, we will discuss them and give brief descriptions for each class.
 
-All aircraft get two free flare/countermeasure launchers as well as no limit on RWR sensors. Additionally, make sure to check the https://docs.google.com/spreadsheets/d/1DOFGylweT3Y92_9r9xegy294vO-UrnEeBix9194XH3Y/view#gid=434466182[Weapon sheet] for other limitations like TtW ratios and such. All aircraft may only have thrust in the forward direction unless specified
+Aircraft are small vehicles that fly and often are used from carriers or land bases. Unless otherwise specified, aircraft may only use thrust in the forward/up directions.
 
 == Types ==
 
-For aircraft, they can be divided into two different types:
 
-* https://github.com/LampFucker/LSN-Server/wiki/Fighters-(Subtype)[Fighters]
-* LINK[Bombers]
+
+== Special Types ==
+
+These aircraft are more specialized aircraft that have limited uses. These aircraft can be used as a substitute for above classes.
+
+
