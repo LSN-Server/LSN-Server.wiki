@@ -15,7 +15,7 @@ Aircraft are small vehicles that fly and often are used from carriers or land ba
 
 These aircraft are more specialized aircraft that have limited uses. These aircraft can be used as a substitute for above classes.
 
-* LINK[Scout Plane] (SP)
+* https://github.com/LSN-Server/LSN-Server/wiki/Scout-Plane[Scout Plane] (SP)
 * LINK[Cargo Plane] (CP)
 * LINK[Stratofortress] (SF)
 * LINK[Helicopter] (UH)
