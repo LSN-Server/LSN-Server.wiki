@@ -6,11 +6,11 @@ Here, we will discuss them and give brief descriptions for each class.
 
 Aircraft are small vehicles that fly and often are used from carriers or land bases. Unless otherwise specified, aircraft may only use thrust in the forward/up directions.
 
-== Types ==
+== Classes ==
 
 
 
-== Special Types ==
+== Special Classes ==
 
 These aircraft are more specialized aircraft that have limited uses. These aircraft can be used as a substitute for above classes.
 
